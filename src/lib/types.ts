@@ -1,4 +1,4 @@
-export type VenueKind = "pub" | "bar" | "biergarten";
+export type VenueKind = "pub" | "bar" | "biergarten" | "restaurant" | "cafe" | "fast_food";
 
 export interface Venue {
     id: string;
@@ -7,6 +7,7 @@ export interface Venue {
     lat: number;
     lon: number;
     outdoorSeating: boolean;
+    cuisine?: string;
     street?: string;
     place?: string;
     website?: string;

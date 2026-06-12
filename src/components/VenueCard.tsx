@@ -1,22 +1,20 @@
 import { formatCanaryDayTime } from "../lib/format";
 import { SUN_STATE_META } from "../lib/sun-states";
 import type { SunInfo, Venue } from "../lib/types";
+import { formatCuisine, kindLabelFor } from "../lib/venue-kinds";
+import { StarRating } from "./StarRating";
 
 interface VenueCardProps {
     venue: Venue;
     sun: SunInfo;
+    rating: number;
     nowMs: number;
     isSelected: boolean;
     onSelect: (venueId: string) => void;
+    onRate: (venueId: string, stars: number | null) => void;
 }
 
-const kindLabel = (venue: Venue): string => {
-    if (venue.kind === "pub") return "pub";
-    if (venue.kind === "biergarten") return "beer garden";
-    return "bar";
-};
-
-export const VenueCard = ({ venue, sun, nowMs, isSelected, onSelect }: VenueCardProps) => {
+export const VenueCard = ({ venue, sun, rating, nowMs, isSelected, onSelect, onRate }: VenueCardProps) => {
     const meta = SUN_STATE_META[sun.state];
     const locationText = [venue.street, venue.place].filter(Boolean).join(", ");
     const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${venue.lat},${venue.lon}`;
@@ -49,7 +47,8 @@ export const VenueCard = ({ venue, sun, nowMs, isSelected, onSelect }: VenueCard
                 </span>
             </div>
             <p className="mt-0.5 text-xs text-clay">
-                {kindLabel(venue)}
+                {kindLabelFor(venue.kind)}
+                {venue.cuisine && ` · ${formatCuisine(venue.cuisine)}`}
                 {venue.outdoorSeating && <span className="font-semibold text-terracotta"> · outdoor seating</span>}
                 {locationText && ` · ${locationText}`}
             </p>
@@ -58,27 +57,34 @@ export const VenueCard = ({ venue, sun, nowMs, isSelected, onSelect }: VenueCard
                     sunny until ~{formatCanaryDayTime(sun.sunnyUntilMs, nowMs)}
                 </p>
             )}
-            <div className="mt-1.5 flex gap-3 text-xs">
-                <a
-                    href={mapsUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    onClick={(event) => event.stopPropagation()}
-                    className="font-semibold text-atlantic underline-offset-2 hover:underline"
-                >
-                    directions ↗
-                </a>
-                {venue.website && (
+            <div className="mt-1.5 flex items-center justify-between gap-2">
+                <div className="flex gap-3 text-xs">
                     <a
-                        href={venue.website}
+                        href={mapsUrl}
                         target="_blank"
                         rel="noopener noreferrer"
                         onClick={(event) => event.stopPropagation()}
                         className="font-semibold text-atlantic underline-offset-2 hover:underline"
                     >
-                        website ↗
+                        directions ↗
                     </a>
-                )}
+                    {venue.website && (
+                        <a
+                            href={venue.website}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            onClick={(event) => event.stopPropagation()}
+                            className="font-semibold text-atlantic underline-offset-2 hover:underline"
+                        >
+                            website ↗
+                        </a>
+                    )}
+                </div>
+                <StarRating
+                    venueName={venue.name}
+                    rating={rating}
+                    onRate={(stars) => onRate(venue.id, stars)}
+                />
             </div>
         </article>
     );

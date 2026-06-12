@@ -1,7 +1,8 @@
 /**
- * Fetches all pubs, bars and biergartens on Tenerife from the Overpass API
- * and writes them to src/data/venues.json. The output is committed so the
- * app never depends on Overpass at runtime. Re-run to refresh the data.
+ * Fetches all pubs, bars, biergartens, restaurants, cafés and fast-food
+ * spots on Tenerife from the Overpass API and writes them to
+ * src/data/venues.json. The output is committed so the app never depends
+ * on Overpass at runtime. Re-run to refresh the data.
  */
 import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -17,8 +18,8 @@ const OVERPASS_ENDPOINTS = [
 const TENERIFE_BBOX = "27.95,-17.00,28.65,-16.05";
 
 const QUERY = `
-[out:json][timeout:90];
-nwr["amenity"~"^(pub|bar|biergarten)$"](${TENERIFE_BBOX});
+[out:json][timeout:120];
+nwr["amenity"~"^(pub|bar|biergarten|restaurant|cafe|fast_food)$"](${TENERIFE_BBOX});
 out center tags;
 `;
 
@@ -35,13 +36,17 @@ interface OverpassResponse {
     elements: OverpassElement[];
 }
 
+const KINDS = ["pub", "bar", "biergarten", "restaurant", "cafe", "fast_food"] as const;
+type Kind = (typeof KINDS)[number];
+
 export interface Venue {
     id: string;
     name: string;
-    kind: "pub" | "bar" | "biergarten";
+    kind: Kind;
     lat: number;
     lon: number;
     outdoorSeating: boolean;
+    cuisine?: string;
     street?: string;
     place?: string;
     website?: string;
@@ -82,8 +87,8 @@ const toVenue = (element: OverpassElement): Venue | null => {
     const lon = element.lon ?? element.center?.lon;
     if (lat === undefined || lon === undefined) return null;
 
-    const amenity = tags["amenity"];
-    if (amenity !== "pub" && amenity !== "bar" && amenity !== "biergarten") return null;
+    const amenity = tags["amenity"] as Kind | undefined;
+    if (amenity === undefined || !KINDS.includes(amenity)) return null;
 
     const name = tags["name"];
     if (!name) return null;
@@ -96,6 +101,8 @@ const toVenue = (element: OverpassElement): Venue | null => {
         lon: Number(lon.toFixed(6)),
         outdoorSeating: tags["outdoor_seating"] !== undefined && tags["outdoor_seating"] !== "no",
     };
+    const cuisine = tags["cuisine"];
+    if (cuisine) venue.cuisine = cuisine;
     const street = tags["addr:street"];
     if (street) venue.street = street;
     const place = tags["addr:city"] ?? tags["addr:suburb"] ?? tags["addr:place"];
