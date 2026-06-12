@@ -1,0 +1,6856 @@
+{
+  "fetchedAt": "2026-06-12T14:36:15.912Z",
+  "source": "OpenStreetMap via Overpass API (ODbL)",
+  "venues": [
+    {
+      "id": "node/2477121669",
+      "name": "¿Q'damos?",
+      "kind": "bar",
+      "lat": 28.365599,
+      "lon": -16.364482,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2504462049",
+      "name": "2001",
+      "kind": "bar",
+      "lat": 28.446775,
+      "lon": -16.297809,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038920",
+      "name": "Abreu",
+      "kind": "bar",
+      "lat": 28.326729,
+      "lon": -16.805965,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6657804524",
+      "name": "Acoustic Whim",
+      "kind": "bar",
+      "lat": 28.081639,
+      "lon": -16.726292,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/10312909909",
+      "name": "Agrocardon",
+      "kind": "bar",
+      "lat": 28.544727,
+      "lon": -16.373524,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 16:00-23:00"
+    },
+    {
+      "id": "way/217530703",
+      "name": "Ahemón Poolbar",
+      "kind": "bar",
+      "lat": 28.120358,
+      "lon": -16.777437,
+      "outdoorSeating": true,
+      "openingHours": "Mo-Su,PH 10:30-18:00"
+    },
+    {
+      "id": "node/2479762428",
+      "name": "Alazán",
+      "kind": "bar",
+      "lat": 28.468141,
+      "lon": -16.258031,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2163296674",
+      "name": "Albatros",
+      "kind": "pub",
+      "lat": 28.010817,
+      "lon": -16.641609,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11049821418",
+      "name": "Alfonso",
+      "kind": "pub",
+      "lat": 28.459599,
+      "lon": -16.265354,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039315",
+      "name": "Algarrobo",
+      "kind": "bar",
+      "lat": 28.412211,
+      "lon": -16.536977,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/439289977",
+      "name": "Alonso",
+      "kind": "bar",
+      "lat": 28.512868,
+      "lon": -16.306007,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1540246879",
+      "name": "Altamira Cocktail Bar Chillout",
+      "kind": "bar",
+      "lat": 28.092745,
+      "lon": -16.746761,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037049",
+      "name": "Amazona",
+      "kind": "bar",
+      "lat": 28.362292,
+      "lon": -16.717836,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/899295894",
+      "name": "Anaga 15",
+      "kind": "pub",
+      "lat": 28.470896,
+      "lon": -16.247497,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5273601655",
+      "name": "Andrés",
+      "kind": "bar",
+      "lat": 28.380123,
+      "lon": -16.64448,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2589481362",
+      "name": "Anthony's Bar",
+      "kind": "bar",
+      "lat": 28.065944,
+      "lon": -16.732224,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13266819401",
+      "name": "Aperitivo Crew",
+      "kind": "bar",
+      "lat": 28.466178,
+      "lon": -16.24925,
+      "outdoorSeating": false,
+      "street": "Calle Cruz Verde"
+    },
+    {
+      "id": "node/5792886662",
+      "name": "Apricot",
+      "kind": "pub",
+      "lat": 28.415023,
+      "lon": -16.536894,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12713530301",
+      "name": "Aquanama Cocktail Bar",
+      "kind": "bar",
+      "lat": 28.417333,
+      "lon": -16.547049,
+      "outdoorSeating": true,
+      "street": "Playa San Telmo"
+    },
+    {
+      "id": "node/5275771083",
+      "name": "Arcoíris",
+      "kind": "bar",
+      "lat": 28.383807,
+      "lon": -16.612235,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037586",
+      "name": "Arepas",
+      "kind": "bar",
+      "lat": 28.367695,
+      "lon": -16.721016,
+      "outdoorSeating": false,
+      "openingHours": "Mo,We,Th 12:00-16:00,19:00-22:00; Fr,Sa 12:00-16:00,19:00-23:00; Su 19:00-22:00"
+    },
+    {
+      "id": "node/2607089547",
+      "name": "Arepera Sucre",
+      "kind": "bar",
+      "lat": 28.467189,
+      "lon": -16.260326,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2996459033",
+      "name": "Argelio",
+      "kind": "bar",
+      "lat": 28.476326,
+      "lon": -16.328571,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/938615700",
+      "name": "Aripe",
+      "kind": "bar",
+      "lat": 28.216146,
+      "lon": -16.767835,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1683157365",
+      "name": "Asador y Arepera Versalles",
+      "kind": "bar",
+      "lat": 28.464194,
+      "lon": -16.263002,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10899643960",
+      "name": "B-Lounge",
+      "kind": "bar",
+      "lat": 28.031422,
+      "lon": -16.598474,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2933492579",
+      "name": "Babuhska's Bar",
+      "kind": "bar",
+      "lat": 28.090619,
+      "lon": -16.734557,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2607756236",
+      "name": "Bacallado",
+      "kind": "bar",
+      "lat": 28.487582,
+      "lon": -16.319093,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11758952470",
+      "name": "Bagheera",
+      "kind": "bar",
+      "lat": 28.239844,
+      "lon": -16.840838,
+      "outdoorSeating": true,
+      "street": "Avenida Quinto Centenario",
+      "place": "Puerto Santiago",
+      "openingHours": "Tu-Sa 19:00-02:00"
+    },
+    {
+      "id": "node/903040122",
+      "name": "Bahia",
+      "kind": "bar",
+      "lat": 28.371339,
+      "lon": -16.767562,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3324018466",
+      "name": "Bahia Beach",
+      "kind": "bar",
+      "lat": 28.022486,
+      "lon": -16.705133,
+      "outdoorSeating": false,
+      "street": "Avenida Marítima",
+      "place": "Palm-Mar"
+    },
+    {
+      "id": "node/932145371",
+      "name": "Bahia Roja",
+      "kind": "bar",
+      "lat": 28.476158,
+      "lon": -16.415995,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4541732096",
+      "name": "Baldo",
+      "kind": "bar",
+      "lat": 28.052349,
+      "lon": -16.722522,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12157072001",
+      "name": "Bambú Lounge",
+      "kind": "bar",
+      "lat": 28.45376,
+      "lon": -16.268718,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/504739144",
+      "name": "Banana Garden Bar",
+      "kind": "bar",
+      "lat": 28.06819,
+      "lon": -16.732084,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5605436152",
+      "name": "Bar",
+      "kind": "bar",
+      "lat": 28.578287,
+      "lon": -16.135242,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6985632920",
+      "name": "Bar - Cabateria Rosi",
+      "kind": "bar",
+      "lat": 28.12137,
+      "lon": -16.768249,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2013732129",
+      "name": "Bar “No name”",
+      "kind": "bar",
+      "lat": 28.378853,
+      "lon": -16.723849,
+      "outdoorSeating": false,
+      "openingHours": "12:00-01:00"
+    },
+    {
+      "id": "node/12406992912",
+      "name": "Bar A Bar",
+      "kind": "bar",
+      "lat": 28.099401,
+      "lon": -16.754227,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/678916661",
+      "name": "Bar AAVV Las Nieves",
+      "kind": "pub",
+      "lat": 28.561293,
+      "lon": -16.217004,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3500639325",
+      "name": "Bar Agrícola",
+      "kind": "bar",
+      "lat": 28.384422,
+      "lon": -16.364681,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2476659593",
+      "name": "Bar Almogrote",
+      "kind": "bar",
+      "lat": 28.077585,
+      "lon": -16.562276,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/339992416",
+      "name": "Bar Annapurna",
+      "kind": "bar",
+      "lat": 28.008673,
+      "lon": -16.652013,
+      "outdoorSeating": false,
+      "place": "Las Galletas",
+      "openingHours": "10:00-22:00"
+    },
+    {
+      "id": "node/6926650974",
+      "name": "Bar Apera Kilometro 101",
+      "kind": "bar",
+      "lat": 28.29527,
+      "lon": -16.815245,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5580445691",
+      "name": "Bar Arepera la Caraqueña",
+      "kind": "bar",
+      "lat": 28.460932,
+      "lon": -16.262141,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Fr 07:00-23:00; Sa 16:00-23:00; Su 17:00-23:00"
+    },
+    {
+      "id": "node/6905395310",
+      "name": "Bar Asomadita",
+      "kind": "pub",
+      "lat": 28.441648,
+      "lon": -16.316903,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1707487776",
+      "name": "Bar Atlántico",
+      "kind": "bar",
+      "lat": 28.008153,
+      "lon": -16.658008,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2261354927",
+      "name": "Bar atlético Arona",
+      "kind": "bar",
+      "lat": 28.098538,
+      "lon": -16.681818,
+      "outdoorSeating": false,
+      "website": "https://bar-atletico-arona.negocio.site/"
+    },
+    {
+      "id": "node/9035724759",
+      "name": "Bar Aurora",
+      "kind": "pub",
+      "lat": 28.468699,
+      "lon": -16.253566,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2607756238",
+      "name": "Bar Avenida",
+      "kind": "bar",
+      "lat": 28.485277,
+      "lon": -16.316499,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/666992244",
+      "name": "Bar Azul",
+      "kind": "bar",
+      "lat": 28.451296,
+      "lon": -16.299952,
+      "outdoorSeating": false,
+      "street": "Urbanización El Cardonal",
+      "place": "Urb. El Cardonal, Taco - San Cristóbal de La Laguna"
+    },
+    {
+      "id": "node/8121556942",
+      "name": "Bar Bahia",
+      "kind": "pub",
+      "lat": 28.371327,
+      "lon": -16.767497,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5474055130",
+      "name": "Bar Barrio Nuevo",
+      "kind": "bar",
+      "lat": 28.471879,
+      "lon": -16.268924,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5368342178",
+      "name": "Bar Benavides",
+      "kind": "bar",
+      "lat": 28.469334,
+      "lon": -16.258948,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2558019270",
+      "name": "Bar Benito Pérez Armas",
+      "kind": "bar",
+      "lat": 28.46002,
+      "lon": -16.265338,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1527273860",
+      "name": "Bar Bonanza",
+      "kind": "pub",
+      "lat": 28.451608,
+      "lon": -16.366574,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11701986646",
+      "name": "Bar Cachimba II",
+      "kind": "bar",
+      "lat": 28.369563,
+      "lon": -16.721077,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2598472346",
+      "name": "Bar Cacique",
+      "kind": "bar",
+      "lat": 28.448473,
+      "lon": -16.297603,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10253443484",
+      "name": "Bar Cafeteria",
+      "kind": "bar",
+      "lat": 28.111572,
+      "lon": -16.593149,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12473412313",
+      "name": "Bar Cafetería",
+      "kind": "bar",
+      "lat": 28.236164,
+      "lon": -16.455452,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13270344771",
+      "name": "Bar Cafeteria El Tanque",
+      "kind": "pub",
+      "lat": 28.485531,
+      "lon": -16.314289,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6680305820",
+      "name": "Bar Cafetería Herrera",
+      "kind": "bar",
+      "lat": 28.528281,
+      "lon": -16.381493,
+      "outdoorSeating": false,
+      "street": "Calle Ignacio Pérez García",
+      "openingHours": "Mo-Th 06:30-22:00; Fr-Sa 06:30-23:00; Su 06:30-14:00"
+    },
+    {
+      "id": "node/2631138758",
+      "name": "Bar Cafetería Jicara",
+      "kind": "bar",
+      "lat": 28.371559,
+      "lon": -16.850863,
+      "outdoorSeating": false,
+      "street": "Calle la Alhóndiga",
+      "place": "Buenavista del Norte"
+    },
+    {
+      "id": "node/5221303513",
+      "name": "Bar Cafeteria Pirdula Abades",
+      "kind": "bar",
+      "lat": 28.143027,
+      "lon": -16.440175,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3495532391",
+      "name": "Bar Cafetería Plaza",
+      "kind": "bar",
+      "lat": 28.23752,
+      "lon": -16.840861,
+      "outdoorSeating": true,
+      "street": "Calle la Tosca",
+      "place": "Puerto Santiago",
+      "openingHours": "Tu-Sa 08:30-22:30; Su 08:30-16:00"
+    },
+    {
+      "id": "node/12069660450",
+      "name": "Bar Cafetería Tgas",
+      "kind": "pub",
+      "lat": 28.382087,
+      "lon": -16.361858,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10038021638",
+      "name": "Bar Capilla",
+      "kind": "bar",
+      "lat": 28.469121,
+      "lon": -16.263483,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6928778162",
+      "name": "Bar Casa Victorino",
+      "kind": "pub",
+      "lat": 28.443168,
+      "lon": -16.324297,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2125201303",
+      "name": "Bar Central",
+      "kind": "bar",
+      "lat": 28.239421,
+      "lon": -16.840616,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2631556340",
+      "name": "Bar Central",
+      "kind": "bar",
+      "lat": 28.372188,
+      "lon": -16.851087,
+      "outdoorSeating": true,
+      "street": "Plaza de los Remedios",
+      "place": "Buenavista del Norte"
+    },
+    {
+      "id": "node/8951021014",
+      "name": "Bar Central",
+      "kind": "pub",
+      "lat": 28.183027,
+      "lon": -16.480459,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/666686428",
+      "name": "Bar Central",
+      "kind": "bar",
+      "lat": 28.450854,
+      "lon": -16.300027,
+      "outdoorSeating": false,
+      "street": "Avenida El Cardonal",
+      "place": "Urb. El Cardonal, Taco - San Cristóbal de La Laguna"
+    },
+    {
+      "id": "node/2598472347",
+      "name": "Bar Centro",
+      "kind": "bar",
+      "lat": 28.448399,
+      "lon": -16.297712,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5304609997",
+      "name": "Bar Chicho",
+      "kind": "bar",
+      "lat": 28.339724,
+      "lon": -16.418828,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10290178594",
+      "name": "Bar Chucho",
+      "kind": "bar",
+      "lat": 28.384392,
+      "lon": -16.527081,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/375433879",
+      "name": "Bar Cocos",
+      "kind": "bar",
+      "lat": 28.238512,
+      "lon": -16.843853,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/12487692901",
+      "name": "Bar Crisfer",
+      "kind": "bar",
+      "lat": 28.051137,
+      "lon": -16.720394,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2500441509",
+      "name": "Bar D'Carlos",
+      "kind": "bar",
+      "lat": 28.461422,
+      "lon": -16.252127,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/359975208",
+      "name": "Bar de Juan Luís",
+      "kind": "bar",
+      "lat": 28.174824,
+      "lon": -16.743429,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2092913442",
+      "name": "Bar el Búnker",
+      "kind": "bar",
+      "lat": 28.4898,
+      "lon": -16.372991,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7141381633",
+      "name": "Bar El Canario",
+      "kind": "bar",
+      "lat": 28.073386,
+      "lon": -16.732587,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/666686427",
+      "name": "Bar El Cardonal",
+      "kind": "bar",
+      "lat": 28.450913,
+      "lon": -16.299963,
+      "outdoorSeating": false,
+      "street": "Avenida El Cardonal",
+      "place": "Urb. El Cardonal, Taco - San Cristóbal de La Laguna"
+    },
+    {
+      "id": "node/6286692773",
+      "name": "Bar El Carmen",
+      "kind": "bar",
+      "lat": 28.374915,
+      "lon": -16.813519,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5768969645",
+      "name": "Bar El Coral",
+      "kind": "pub",
+      "lat": 28.447755,
+      "lon": -16.301205,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Fr 07:00-23:00"
+    },
+    {
+      "id": "node/2101211695",
+      "name": "Bar el Hoyo",
+      "kind": "bar",
+      "lat": 28.488255,
+      "lon": -16.279505,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5675612436",
+      "name": "Bar el Molino",
+      "kind": "bar",
+      "lat": 28.42735,
+      "lon": -16.314003,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2703138258",
+      "name": "Bar el Puente",
+      "kind": "bar",
+      "lat": 28.3132,
+      "lon": -16.411767,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5407230891",
+      "name": "Bar El Sobradillo",
+      "kind": "bar",
+      "lat": 28.440449,
+      "lon": -16.322201,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5359512955",
+      "name": "Bar Enrique",
+      "kind": "pub",
+      "lat": 28.447569,
+      "lon": -16.36792,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1534696562",
+      "name": "Bar Esmeralda",
+      "kind": "pub",
+      "lat": 28.411655,
+      "lon": -16.552865,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10210997017",
+      "name": "Bar Fermar",
+      "kind": "pub",
+      "lat": 28.471791,
+      "lon": -16.248166,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6308896987",
+      "name": "Bar Flores",
+      "kind": "bar",
+      "lat": 28.365154,
+      "lon": -16.577869,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6349903293",
+      "name": "Bar Francis",
+      "kind": "bar",
+      "lat": 28.098146,
+      "lon": -16.682233,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11768937041",
+      "name": "BAR FRESH",
+      "kind": "bar",
+      "lat": 28.08273,
+      "lon": -16.734349,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/445408144",
+      "name": "Bar Gran Torino",
+      "kind": "bar",
+      "lat": 28.415244,
+      "lon": -16.533306,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5881456817",
+      "name": "Bar Guarapo",
+      "kind": "bar",
+      "lat": 28.446137,
+      "lon": -16.303682,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886089869",
+      "name": "Bar Habasko - The hidden Bar",
+      "kind": "bar",
+      "lat": 28.416258,
+      "lon": -16.545191,
+      "outdoorSeating": true,
+      "street": "Avenida de la Familia Betancourt y Molina",
+      "place": "Puerto de la Cruz",
+      "website": "https://www.bar-habasko.es",
+      "openingHours": "Mo-Sa 17:00-00:00"
+    },
+    {
+      "id": "node/11290443728",
+      "name": "Bar Islas Canarias",
+      "kind": "bar",
+      "lat": 28.462833,
+      "lon": -16.268771,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2959744133",
+      "name": "Bar Jarana",
+      "kind": "bar",
+      "lat": 28.233224,
+      "lon": -16.840864,
+      "outdoorSeating": true,
+      "street": "Avenida Marítima",
+      "place": "Puerto de Santiago"
+    },
+    {
+      "id": "node/2108653444",
+      "name": "Bar Jose",
+      "kind": "bar",
+      "lat": 28.382186,
+      "lon": -16.523835,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10038019820",
+      "name": "Bar José Manuel",
+      "kind": "bar",
+      "lat": 28.46868,
+      "lon": -16.263575,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1538720506",
+      "name": "Bar Juani",
+      "kind": "pub",
+      "lat": 28.543553,
+      "lon": -16.247317,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2126224553",
+      "name": "Bar La Placita",
+      "kind": "bar",
+      "lat": 28.450752,
+      "lon": -16.288298,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13063670631",
+      "name": "Bar la Tropical",
+      "kind": "pub",
+      "lat": 28.484496,
+      "lon": -16.316122,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1674069354",
+      "name": "Bar La Vera",
+      "kind": "bar",
+      "lat": 28.418348,
+      "lon": -16.328953,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5304609998",
+      "name": "Bar Lalo",
+      "kind": "bar",
+      "lat": 28.339831,
+      "lon": -16.419024,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1258619339",
+      "name": "Bar las Estrellas",
+      "kind": "bar",
+      "lat": 28.229195,
+      "lon": -16.759839,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/375115511",
+      "name": "Bar las Laderas",
+      "kind": "bar",
+      "lat": 28.271396,
+      "lon": -16.818716,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6125681725",
+      "name": "Bar Las Nieves",
+      "kind": "bar",
+      "lat": 28.36346,
+      "lon": -16.758432,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Th 09:30-14:00,16:00-22:00; Fr,Sa 09:30-14:00,16:00-23:00; Su 09:30-14:00,17:00-22:00"
+    },
+    {
+      "id": "node/5290630695",
+      "name": "Bar las Pirámides",
+      "kind": "bar",
+      "lat": 28.318451,
+      "lon": -16.408526,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4588968982",
+      "name": "Bar Levante",
+      "kind": "bar",
+      "lat": 28.450319,
+      "lon": -16.456918,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1697905852",
+      "name": "Bar los Cazadores",
+      "kind": "bar",
+      "lat": 28.401558,
+      "lon": -16.360886,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2607756240",
+      "name": "Bar Los Guanches",
+      "kind": "bar",
+      "lat": 28.48514,
+      "lon": -16.316557,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5189688130",
+      "name": "Bar los Llaneros",
+      "kind": "bar",
+      "lat": 28.327476,
+      "lon": -16.78824,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3605797719",
+      "name": "Bar los Llanos",
+      "kind": "bar",
+      "lat": 28.419436,
+      "lon": -16.327432,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5588431324",
+      "name": "Bar Mayfren",
+      "kind": "bar",
+      "lat": 28.378758,
+      "lon": -16.584698,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1541053182",
+      "name": "Bar Medano",
+      "kind": "bar",
+      "lat": 28.044305,
+      "lon": -16.538888,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5304785276",
+      "name": "Bar Mencey",
+      "kind": "bar",
+      "lat": 28.340218,
+      "lon": -16.421484,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5588430940",
+      "name": "Bar Mencey Bencomo",
+      "kind": "bar",
+      "lat": 28.388605,
+      "lon": -16.583962,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1447137160",
+      "name": "Bar Miami",
+      "kind": "bar",
+      "lat": 28.067463,
+      "lon": -16.727502,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7153493858",
+      "name": "Bar Miami",
+      "kind": "bar",
+      "lat": 28.085683,
+      "lon": -16.732404,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11840718865",
+      "name": "Bar Ortega",
+      "kind": "bar",
+      "lat": 28.465771,
+      "lon": -16.267406,
+      "outdoorSeating": false,
+      "street": "Avenida Islas Canarias",
+      "place": "Santa Cruz de Tenerife"
+    },
+    {
+      "id": "node/6356451026",
+      "name": "Bar Paez",
+      "kind": "bar",
+      "lat": 28.505204,
+      "lon": -16.192716,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/3723898493",
+      "name": "Bar Parada",
+      "kind": "bar",
+      "lat": 28.237019,
+      "lon": -16.794403,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Fr 07:00-22:00; Sa 07:00-13:00"
+    },
+    {
+      "id": "node/9550425717",
+      "name": "Bar Pedro",
+      "kind": "bar",
+      "lat": 28.481715,
+      "lon": -16.310483,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2631556337",
+      "name": "Bar Pilón",
+      "kind": "bar",
+      "lat": 28.372065,
+      "lon": -16.851056,
+      "outdoorSeating": true,
+      "street": "Plaza de los Remedios",
+      "place": "Buenavista del Norte"
+    },
+    {
+      "id": "node/5868215435",
+      "name": "Bar Pirámide",
+      "kind": "bar",
+      "lat": 28.322841,
+      "lon": -16.410909,
+      "outdoorSeating": false,
+      "street": "Avenida Venezuela",
+      "place": "Güímar"
+    },
+    {
+      "id": "way/714468909",
+      "name": "Bar Piscina",
+      "kind": "bar",
+      "lat": 28.125778,
+      "lon": -16.772403,
+      "outdoorSeating": false,
+      "street": "Residencial Marina Palace",
+      "place": "Playa Paraíso, Adeje"
+    },
+    {
+      "id": "node/2587900113",
+      "name": "Bar Quico",
+      "kind": "bar",
+      "lat": 28.490753,
+      "lon": -16.322986,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4588968913",
+      "name": "Bar Rally 1",
+      "kind": "bar",
+      "lat": 28.454644,
+      "lon": -16.452377,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12425896628",
+      "name": "Bar Renato",
+      "kind": "bar",
+      "lat": 28.011179,
+      "lon": -16.640979,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/634352122",
+      "name": "Bar RH+",
+      "kind": "bar",
+      "lat": 28.434922,
+      "lon": -16.308809,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10259442071",
+      "name": "Bar Rimavi",
+      "kind": "bar",
+      "lat": 28.111489,
+      "lon": -16.593375,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6308896986",
+      "name": "Bar Rte. Le Terazza",
+      "kind": "bar",
+      "lat": 28.364936,
+      "lon": -16.577785,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2462716957",
+      "name": "Bar Ruperto",
+      "kind": "bar",
+      "lat": 28.42895,
+      "lon": -16.476779,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6356451023",
+      "name": "Bar San Andres",
+      "kind": "bar",
+      "lat": 28.505111,
+      "lon": -16.192613,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11799933923",
+      "name": "Bar San Felipe La Caleta De Arico",
+      "kind": "bar",
+      "lat": 28.102415,
+      "lon": -16.476826,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/548424649",
+      "name": "Bar San José",
+      "kind": "bar",
+      "lat": 28.261236,
+      "lon": -16.429613,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11290476379",
+      "name": "Bar Tanausú",
+      "kind": "bar",
+      "lat": 28.463062,
+      "lon": -16.2685,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10207713406",
+      "name": "Bar Tasca El Bohío",
+      "kind": "pub",
+      "lat": 28.463248,
+      "lon": -16.253803,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3724355614",
+      "name": "Bar Tenerife",
+      "kind": "bar",
+      "lat": 28.211502,
+      "lon": -16.784546,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1707666975",
+      "name": "Bar Tijoco Alto",
+      "kind": "bar",
+      "lat": 28.168713,
+      "lon": -16.733703,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11608570193",
+      "name": "Bar Trébol",
+      "kind": "bar",
+      "lat": 28.410682,
+      "lon": -16.536941,
+      "outdoorSeating": true,
+      "street": "Calle Camelia",
+      "place": "Puerto de la Cruz"
+    },
+    {
+      "id": "node/7152282413",
+      "name": "Bar Unico",
+      "kind": "bar",
+      "lat": 28.266587,
+      "lon": -16.808066,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3635934618",
+      "name": "Bar Vanessa",
+      "kind": "bar",
+      "lat": 28.185222,
+      "lon": -16.765267,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9035724758",
+      "name": "Bar Villa Cortés",
+      "kind": "pub",
+      "lat": 28.056604,
+      "lon": -16.736342,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3093307016",
+      "name": "Bar Yaracuy",
+      "kind": "bar",
+      "lat": 28.354277,
+      "lon": -16.37031,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/5304611887",
+      "name": "Bar-Cafetería El Pino",
+      "kind": "bar",
+      "lat": 28.3399,
+      "lon": -16.415043,
+      "outdoorSeating": false,
+      "openingHours": "Tu-Fr 08:00-16:00,18:30-23:00; Sa,Su 09:00-16:00,19:00-23:00"
+    },
+    {
+      "id": "node/2632220305",
+      "name": "Bar-Casino",
+      "kind": "bar",
+      "lat": 28.369862,
+      "lon": -16.848927,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8564444717",
+      "name": "Barraquito",
+      "kind": "bar",
+      "lat": 28.246516,
+      "lon": -16.841396,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4659038187",
+      "name": "Beach bar Areia",
+      "kind": "bar",
+      "lat": 28.20686,
+      "lon": -16.835174,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11140082370",
+      "name": "Bebe Birra",
+      "kind": "pub",
+      "lat": 28.365271,
+      "lon": -16.364643,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5236199664",
+      "name": "Bee Hive Pub II",
+      "kind": "bar",
+      "lat": 28.412267,
+      "lon": -16.541501,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9476877321",
+      "name": "Beeches Brook",
+      "kind": "pub",
+      "lat": 28.23878,
+      "lon": -16.844589,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5054924721",
+      "name": "Beers",
+      "kind": "pub",
+      "lat": 28.465003,
+      "lon": -16.250533,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 13:30-16:00,20:00-23:00"
+    },
+    {
+      "id": "node/5792886115",
+      "name": "Beers",
+      "kind": "bar",
+      "lat": 28.489729,
+      "lon": -16.317763,
+      "outdoorSeating": false,
+      "openingHours": "Su-Th 14:00-16:00,20:00-23:00; Fr,Sa 14:00-16:00,20:00-24:00"
+    },
+    {
+      "id": "node/903036988",
+      "name": "Bei Thomas",
+      "kind": "pub",
+      "lat": 28.415111,
+      "lon": -16.538199,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12449712009",
+      "name": "Berlín 89",
+      "kind": "bar",
+      "lat": 28.470242,
+      "lon": -16.24762,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/771664584",
+      "name": "Berto",
+      "kind": "bar",
+      "lat": 28.225718,
+      "lon": -16.834318,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039507",
+      "name": "Big Ben",
+      "kind": "pub",
+      "lat": 28.380366,
+      "lon": -16.686718,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903958775",
+      "name": "Billares Garviana",
+      "kind": "bar",
+      "lat": 28.412821,
+      "lon": -16.557293,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/312553041",
+      "name": "Billares Oro Viejo",
+      "kind": "pub",
+      "lat": 28.066035,
+      "lon": -16.729909,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2513871681",
+      "name": "Bimbache",
+      "kind": "bar",
+      "lat": 28.463207,
+      "lon": -16.253302,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2010262090",
+      "name": "Black Jack",
+      "kind": "bar",
+      "lat": 28.437489,
+      "lon": -16.305741,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5469343247",
+      "name": "Bliss Bar",
+      "kind": "bar",
+      "lat": 28.236314,
+      "lon": -16.842266,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2622756789",
+      "name": "Blues Bar",
+      "kind": "bar",
+      "lat": 28.483812,
+      "lon": -16.314874,
+      "outdoorSeating": false,
+      "street": "Calle Doctor Zamenhoff",
+      "place": "San Cristobal de La Laguna"
+    },
+    {
+      "id": "node/3665052827",
+      "name": "Bocaditos",
+      "kind": "bar",
+      "lat": 28.46249,
+      "lon": -16.263698,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/10292822909",
+      "name": "Bocaditos Chafiras",
+      "kind": "bar",
+      "lat": 28.050271,
+      "lon": -16.634519,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2587268880",
+      "name": "Bodegón Artillería",
+      "kind": "bar",
+      "lat": 28.489536,
+      "lon": -16.320228,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7063590417",
+      "name": "Bodegón Canario",
+      "kind": "bar",
+      "lat": 28.128444,
+      "lon": -16.782829,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5278139298",
+      "name": "Bodegon el Acueducto",
+      "kind": "pub",
+      "lat": 28.382004,
+      "lon": -16.584286,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1081614106",
+      "name": "Bodegón Pepe y Lola",
+      "kind": "bar",
+      "lat": 28.113255,
+      "lon": -16.767741,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Fr 10:00-20:30; Sa,Su 10:00-21:30; PH off"
+    },
+    {
+      "id": "node/4885393156",
+      "name": "Bodeguita el Canalizo",
+      "kind": "bar",
+      "lat": 28.521801,
+      "lon": -16.336915,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Th 13:00-18:00; Fr 13:00-16:30,19:30-23:00; Sa 13:00-17:00"
+    },
+    {
+      "id": "node/13238333996",
+      "name": "Bojangles",
+      "kind": "pub",
+      "lat": 28.051958,
+      "lon": -16.707594,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13659751329",
+      "name": "bola",
+      "kind": "bar",
+      "lat": 28.011692,
+      "lon": -16.641124,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/318615077",
+      "name": "Bolero Moca Bar",
+      "kind": "bar",
+      "lat": 28.18044,
+      "lon": -16.790112,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9003577194",
+      "name": "Bolivar",
+      "kind": "pub",
+      "lat": 28.465727,
+      "lon": -16.287272,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 18:30-23:45"
+    },
+    {
+      "id": "node/439289985",
+      "name": "Bomberos",
+      "kind": "bar",
+      "lat": 28.512753,
+      "lon": -16.305991,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2060016545",
+      "name": "Bottom Turn",
+      "kind": "bar",
+      "lat": 28.418103,
+      "lon": -16.542413,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5469343254",
+      "name": "Bravo",
+      "kind": "bar",
+      "lat": 28.238355,
+      "lon": -16.84223,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Sa 09:30-15:00,17:00-23:00"
+    },
+    {
+      "id": "node/312555464",
+      "name": "Bread & Cake",
+      "kind": "pub",
+      "lat": 28.065869,
+      "lon": -16.728997,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10899666905",
+      "name": "Breeze",
+      "kind": "bar",
+      "lat": 28.03057,
+      "lon": -16.598255,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038079",
+      "name": "Brisamar",
+      "kind": "bar",
+      "lat": 28.378069,
+      "lon": -16.723163,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/675995483",
+      "name": "Britannia Inn",
+      "kind": "pub",
+      "lat": 28.121926,
+      "lon": -16.774122,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8356960513",
+      "name": "Buddy's",
+      "kind": "pub",
+      "lat": 28.415415,
+      "lon": -16.5471,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5124483723",
+      "name": "Bulash Burger and Bar",
+      "kind": "bar",
+      "lat": 28.490544,
+      "lon": -16.318601,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4322941789",
+      "name": "Bulevard",
+      "kind": "pub",
+      "lat": 28.470223,
+      "lon": -16.252034,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1322646093",
+      "name": "Caballo Blanco",
+      "kind": "bar",
+      "lat": 28.454219,
+      "lon": -16.452937,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1784820248",
+      "name": "Cabello",
+      "kind": "bar",
+      "lat": 28.049593,
+      "lon": -16.623055,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1494633865",
+      "name": "Caddyshack",
+      "kind": "bar",
+      "lat": 28.029113,
+      "lon": -16.611176,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3605797720",
+      "name": "Café Bar Claudio",
+      "kind": "bar",
+      "lat": 28.427731,
+      "lon": -16.313619,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3636733637",
+      "name": "Cafe Bar Los Balcones",
+      "kind": "bar",
+      "lat": 28.387852,
+      "lon": -16.525875,
+      "outdoorSeating": false,
+      "street": "Calle San Francisco",
+      "place": "La Orotava",
+      "openingHours": "Mo-Fr 08:00-17:00; Sa 09:00-15:00"
+    },
+    {
+      "id": "node/3594606293",
+      "name": "Café Bar Tijarafe",
+      "kind": "bar",
+      "lat": 28.424917,
+      "lon": -16.492525,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/11281477879",
+      "name": "Café de Pedro",
+      "kind": "pub",
+      "lat": 28.522178,
+      "lon": -16.338049,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12487693001",
+      "name": "Café Olé",
+      "kind": "bar",
+      "lat": 28.054055,
+      "lon": -16.728861,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7153483208",
+      "name": "Café Royale",
+      "kind": "bar",
+      "lat": 28.084542,
+      "lon": -16.732464,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9004171556",
+      "name": "Cafetería arepera Los Llanos",
+      "kind": "pub",
+      "lat": 28.466437,
+      "lon": -16.286519,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/916215900",
+      "name": "Cafetería Goya",
+      "kind": "bar",
+      "lat": 28.492795,
+      "lon": -16.314337,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4044677967",
+      "name": "Cafeteria Mencey",
+      "kind": "bar",
+      "lat": 28.008767,
+      "lon": -16.654612,
+      "outdoorSeating": false,
+      "street": "Avenida Principe Felipe",
+      "place": "Las Galletas"
+    },
+    {
+      "id": "node/12487693101",
+      "name": "Cafeteria Sole",
+      "kind": "bar",
+      "lat": 28.055362,
+      "lon": -16.725432,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5580445690",
+      "name": "Cafetería Terraza J.M.",
+      "kind": "bar",
+      "lat": 28.460882,
+      "lon": -16.262153,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11524864818",
+      "name": "Cafetería Tropin",
+      "kind": "bar",
+      "lat": 28.194519,
+      "lon": -16.422481,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2169478042",
+      "name": "Calabärdo Bar",
+      "kind": "pub",
+      "lat": 28.010826,
+      "lon": -16.641683,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792862473",
+      "name": "Campo Sol",
+      "kind": "bar",
+      "lat": 28.369675,
+      "lon": -16.713732,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5588431004",
+      "name": "Canarias",
+      "kind": "bar",
+      "lat": 28.380568,
+      "lon": -16.584403,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/1772682204",
+      "name": "Capitan",
+      "kind": "bar",
+      "lat": 28.241546,
+      "lon": -16.403125,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4496755842",
+      "name": "Carlsberg Bar",
+      "kind": "bar",
+      "lat": 28.047058,
+      "lon": -16.57902,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903036862",
+      "name": "Casa Africa",
+      "kind": "bar",
+      "lat": 28.569463,
+      "lon": -16.204285,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037577",
+      "name": "Casa Celso",
+      "kind": "bar",
+      "lat": 28.393251,
+      "lon": -16.592381,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2554180223",
+      "name": "Casa Chicha",
+      "kind": "bar",
+      "lat": 28.37916,
+      "lon": -16.72407,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038572",
+      "name": "Casa Domingo",
+      "kind": "bar",
+      "lat": 28.53716,
+      "lon": -16.234006,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2500563817",
+      "name": "Casa Nico",
+      "kind": "bar",
+      "lat": 28.461714,
+      "lon": -16.255553,
+      "outdoorSeating": false,
+      "street": "Calle Leoncio Rodríguez"
+    },
+    {
+      "id": "node/13658844158",
+      "name": "Casa Pepe",
+      "kind": "bar",
+      "lat": 28.295928,
+      "lon": -16.37412,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Fr 08:00-15:00"
+    },
+    {
+      "id": "node/1237151926",
+      "name": "Casa Rodrigo",
+      "kind": "bar",
+      "lat": 28.12319,
+      "lon": -16.774329,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3854603280",
+      "name": "Casa Tino",
+      "kind": "bar",
+      "lat": 28.485958,
+      "lon": -16.39236,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12668879301",
+      "name": "casa veranico",
+      "kind": "bar",
+      "lat": 28.464938,
+      "lon": -16.248907,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12521266094",
+      "name": "Casa Veranico",
+      "kind": "bar",
+      "lat": 28.464933,
+      "lon": -16.248847,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1613876900",
+      "name": "Casablanca",
+      "kind": "pub",
+      "lat": 28.05226,
+      "lon": -16.722848,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 22:00-04:00"
+    },
+    {
+      "id": "node/2518282393",
+      "name": "Castillo",
+      "kind": "bar",
+      "lat": 28.505123,
+      "lon": -16.191135,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2562528946",
+      "name": "Castro",
+      "kind": "bar",
+      "lat": 28.456642,
+      "lon": -16.281654,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2499397409",
+      "name": "Ceda el Paso",
+      "kind": "bar",
+      "lat": 28.46095,
+      "lon": -16.255089,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6976210311",
+      "name": "Celia",
+      "kind": "bar",
+      "lat": 28.46302,
+      "lon": -16.252461,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/886087954",
+      "name": "Cellino",
+      "kind": "bar",
+      "lat": 28.416762,
+      "lon": -16.545275,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5273601950",
+      "name": "Central",
+      "kind": "bar",
+      "lat": 28.373989,
+      "lon": -16.653133,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5275771081",
+      "name": "Central",
+      "kind": "bar",
+      "lat": 28.384133,
+      "lon": -16.611503,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5368528839",
+      "name": "Centro Cultural Tabaiba",
+      "kind": "bar",
+      "lat": 28.395199,
+      "lon": -16.647682,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/11053441464",
+      "name": "Cervecería caruso",
+      "kind": "pub",
+      "lat": 28.460729,
+      "lon": -16.264218,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903036789",
+      "name": "Cervecería City",
+      "kind": "bar",
+      "lat": 28.414778,
+      "lon": -16.538093,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12750133294",
+      "name": "Cervecería Leffe Bulevar",
+      "kind": "pub",
+      "lat": 28.470171,
+      "lon": -16.251973,
+      "outdoorSeating": false,
+      "street": "Calle Puerto Escondido",
+      "place": "Santa Cruz de Tenerife"
+    },
+    {
+      "id": "node/11731235051",
+      "name": "Cervecería Trigo Limpio",
+      "kind": "bar",
+      "lat": 28.235001,
+      "lon": -16.84005,
+      "outdoorSeating": true,
+      "website": "https://elgranrubowski12.wixsite.com/trigolimpio/",
+      "openingHours": "We-Mo 17:00-02:00"
+    },
+    {
+      "id": "node/903037281",
+      "name": "Chavique",
+      "kind": "bar",
+      "lat": 28.516716,
+      "lon": -16.362838,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13238333997",
+      "name": "Chicago's",
+      "kind": "pub",
+      "lat": 28.052298,
+      "lon": -16.707307,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886088391",
+      "name": "Chingón",
+      "kind": "pub",
+      "lat": 28.415966,
+      "lon": -16.552335,
+      "outdoorSeating": false,
+      "street": "Calle Puerto Viejo",
+      "place": "Puerto de la Cruz"
+    },
+    {
+      "id": "node/2558212689",
+      "name": "Chinyero",
+      "kind": "bar",
+      "lat": 28.213519,
+      "lon": -16.782764,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/446627835",
+      "name": "Chiringuito Bollullo",
+      "kind": "bar",
+      "lat": 28.41738,
+      "lon": -16.519873,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 10:00-18:00"
+    },
+    {
+      "id": "node/1592638970",
+      "name": "Chiringuito Casa Hilario",
+      "kind": "bar",
+      "lat": 28.556047,
+      "lon": -16.265439,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2021242564",
+      "name": "Chiringuito Pipo",
+      "kind": "bar",
+      "lat": 28.418361,
+      "lon": -16.550655,
+      "outdoorSeating": false,
+      "openingHours": "PH,Mo-Su 11:00-18:00"
+    },
+    {
+      "id": "node/3544736990",
+      "name": "Chiringuito Pirata",
+      "kind": "bar",
+      "lat": 28.030306,
+      "lon": -16.563348,
+      "outdoorSeating": false,
+      "openingHours": "Tu-Sa 09:00-18:00"
+    },
+    {
+      "id": "node/5675610594",
+      "name": "Choliguero",
+      "kind": "bar",
+      "lat": 28.423325,
+      "lon": -16.318768,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5598413127",
+      "name": "Churrería la Tradicional",
+      "kind": "bar",
+      "lat": 28.465717,
+      "lon": -16.251484,
+      "outdoorSeating": false,
+      "openingHours": "Th-Su 07:00-12:30"
+    },
+    {
+      "id": "node/13268592801",
+      "name": "Clavel 9",
+      "kind": "bar",
+      "lat": 28.466085,
+      "lon": -16.249562,
+      "outdoorSeating": false,
+      "street": "Calle Clavel"
+    },
+    {
+      "id": "node/903037827",
+      "name": "Clavelito",
+      "kind": "bar",
+      "lat": 28.363598,
+      "lon": -16.8455,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5986687511",
+      "name": "Club de Dardos Tenbar Team 180",
+      "kind": "bar",
+      "lat": 28.436318,
+      "lon": -16.309448,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/932145366",
+      "name": "Club Parque",
+      "kind": "bar",
+      "lat": 28.498113,
+      "lon": -16.412594,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7139662680",
+      "name": "Club swingers Mystique",
+      "kind": "bar",
+      "lat": 28.079748,
+      "lon": -16.731298,
+      "outdoorSeating": false,
+      "street": "Avenida de los pueblos Complejo Marina Primavera Fase II",
+      "place": "San Eugenio Bajo, Adeje",
+      "website": "https://www.mystiquetenerife.com/",
+      "openingHours": "We-Sa 22:00-03:00"
+    },
+    {
+      "id": "node/5792862468",
+      "name": "CMR",
+      "kind": "bar",
+      "lat": 28.369761,
+      "lon": -16.69269,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7139619202",
+      "name": "cobra bar",
+      "kind": "bar",
+      "lat": 28.080239,
+      "lon": -16.730483,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7054969778",
+      "name": "Coconut",
+      "kind": "bar",
+      "lat": 28.078343,
+      "lon": -16.732333,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13266816501",
+      "name": "Coctelería Memphis Belle",
+      "kind": "bar",
+      "lat": 28.46888,
+      "lon": -16.260789,
+      "outdoorSeating": false,
+      "street": "Calle de los Sueños"
+    },
+    {
+      "id": "node/5593288296",
+      "name": "Cofradía de Pescadores",
+      "kind": "bar",
+      "lat": 28.294403,
+      "lon": -16.375679,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10214611416",
+      "name": "Con limón y sal",
+      "kind": "bar",
+      "lat": 28.470028,
+      "lon": -16.247657,
+      "outdoorSeating": true,
+      "website": "https://www.siganbailando.com/"
+    },
+    {
+      "id": "node/12311625032",
+      "name": "Con Pasion",
+      "kind": "bar",
+      "lat": 28.416065,
+      "lon": -16.546231,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/6905360821",
+      "name": "Conipa 2",
+      "kind": "pub",
+      "lat": 28.441367,
+      "lon": -16.314469,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2055144211",
+      "name": "Copacabana",
+      "kind": "bar",
+      "lat": 28.415862,
+      "lon": -16.550474,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1613882120",
+      "name": "Costa",
+      "kind": "pub",
+      "lat": 28.051646,
+      "lon": -16.721895,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 17:00-23:00"
+    },
+    {
+      "id": "node/2554343032",
+      "name": "Costa Sur",
+      "kind": "bar",
+      "lat": 28.44591,
+      "lon": -16.273031,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8757351705",
+      "name": "Cruz Calle el Medio",
+      "kind": "pub",
+      "lat": 28.377158,
+      "lon": -16.585361,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9264415299",
+      "name": "Cuki",
+      "kind": "bar",
+      "lat": 28.412107,
+      "lon": -16.541594,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/6363238477",
+      "name": "Da `Yago",
+      "kind": "bar",
+      "lat": 28.237418,
+      "lon": -16.843042,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1507148172",
+      "name": "Dabda",
+      "kind": "bar",
+      "lat": 28.027391,
+      "lon": -16.60667,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9138393652",
+      "name": "David Rodriguez",
+      "kind": "bar",
+      "lat": 28.417886,
+      "lon": -16.54887,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/9681186992",
+      "name": "De Cañas y vinos",
+      "kind": "pub",
+      "lat": 28.522491,
+      "lon": -16.337985,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9496620121",
+      "name": "De Carlos",
+      "kind": "bar",
+      "lat": 28.200879,
+      "lon": -16.828099,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886090153",
+      "name": "DegustaMe",
+      "kind": "pub",
+      "lat": 28.415233,
+      "lon": -16.545847,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792886029",
+      "name": "Delicias de la Tierra",
+      "kind": "bar",
+      "lat": 28.487818,
+      "lon": -16.315281,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2498397807",
+      "name": "DeliKafé",
+      "kind": "bar",
+      "lat": 28.468226,
+      "lon": -16.255102,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8137626440",
+      "name": "Deportivo",
+      "kind": "pub",
+      "lat": 28.368209,
+      "lon": -16.702979,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2620124771",
+      "name": "Deportivo Bar Cafeteria",
+      "kind": "pub",
+      "lat": 28.051498,
+      "lon": -16.720374,
+      "outdoorSeating": true,
+      "street": "Avenida de Suecia"
+    },
+    {
+      "id": "node/1097743406",
+      "name": "Don Boñuelo",
+      "kind": "bar",
+      "lat": 28.052533,
+      "lon": -16.607146,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9244463629",
+      "name": "Don Eduardo",
+      "kind": "bar",
+      "lat": 28.416157,
+      "lon": -16.543922,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3665052829",
+      "name": "Don Juan",
+      "kind": "bar",
+      "lat": 28.462448,
+      "lon": -16.263536,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6979861512",
+      "name": "Don Pollo",
+      "kind": "pub",
+      "lat": 28.445277,
+      "lon": -16.309602,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6732286402",
+      "name": "Don Quijote",
+      "kind": "bar",
+      "lat": 28.36892,
+      "lon": -16.364503,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10202953441",
+      "name": "Donde Fran",
+      "kind": "pub",
+      "lat": 28.435588,
+      "lon": -16.305073,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3679962908",
+      "name": "Donde Marga",
+      "kind": "bar",
+      "lat": 28.462052,
+      "lon": -16.252484,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/1072474586",
+      "name": "Donde Tato",
+      "kind": "pub",
+      "lat": 28.239181,
+      "lon": -16.843868,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5275771080",
+      "name": "Dorada",
+      "kind": "bar",
+      "lat": 28.384058,
+      "lon": -16.61102,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/262127110",
+      "name": "Down Under Bar",
+      "kind": "pub",
+      "lat": 28.065558,
+      "lon": -16.730335,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11394974680",
+      "name": "Dracaena Club",
+      "kind": "pub",
+      "lat": 28.378831,
+      "lon": -16.70057,
+      "outdoorSeating": false,
+      "website": "https://dracaenaclub.com/"
+    },
+    {
+      "id": "node/938615693",
+      "name": "Eclipse",
+      "kind": "bar",
+      "lat": 28.211626,
+      "lon": -16.78157,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11387562599",
+      "name": "Eden Cocktail & Gin Club",
+      "kind": "bar",
+      "lat": 28.129487,
+      "lon": -16.781316,
+      "outdoorSeating": true,
+      "street": "Calle El Jable",
+      "place": "Adeje",
+      "website": "https://myedencocktails.com/",
+      "openingHours": "Mo-Su 17:00-00:00"
+    },
+    {
+      "id": "node/3664995125",
+      "name": "El Alivio",
+      "kind": "bar",
+      "lat": 28.462574,
+      "lon": -16.264051,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2554343791",
+      "name": "El Almácigo",
+      "kind": "bar",
+      "lat": 28.069557,
+      "lon": -16.65918,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4710986189",
+      "name": "El Bichero",
+      "kind": "bar",
+      "lat": 28.008103,
+      "lon": -16.658215,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2469226942",
+      "name": "El Brillante",
+      "kind": "bar",
+      "lat": 28.46021,
+      "lon": -16.256779,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4040033494",
+      "name": "El Búho",
+      "kind": "bar",
+      "lat": 28.484363,
+      "lon": -16.314673,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038526",
+      "name": "El Cafe",
+      "kind": "bar",
+      "lat": 28.295652,
+      "lon": -16.815319,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/4598301597",
+      "name": "El Calvario",
+      "kind": "bar",
+      "lat": 28.568727,
+      "lon": -16.325011,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/532107517",
+      "name": "El Camino",
+      "kind": "bar",
+      "lat": 28.414856,
+      "lon": -16.543343,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Sa 08:00-22:00"
+    },
+    {
+      "id": "node/2503316622",
+      "name": "El Can",
+      "kind": "bar",
+      "lat": 28.446647,
+      "lon": -16.293819,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6028341379",
+      "name": "El Canana",
+      "kind": "bar",
+      "lat": 28.442662,
+      "lon": -16.316576,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4559890525",
+      "name": "El Canon",
+      "kind": "bar",
+      "lat": 28.122626,
+      "lon": -16.728705,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1198816442",
+      "name": "El Chiringuito",
+      "kind": "bar",
+      "lat": 28.082935,
+      "lon": -16.733342,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1519361466",
+      "name": "El Chiringuito",
+      "kind": "bar",
+      "lat": 28.085479,
+      "lon": -16.736877,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039855",
+      "name": "El Chorro",
+      "kind": "bar",
+      "lat": 28.504859,
+      "lon": -16.193482,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2959754646",
+      "name": "El Chorro",
+      "kind": "bar",
+      "lat": 28.202356,
+      "lon": -16.830612,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6976210313",
+      "name": "El Coral",
+      "kind": "bar",
+      "lat": 28.462758,
+      "lon": -16.252251,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/886089909",
+      "name": "El Drago",
+      "kind": "bar",
+      "lat": 28.415734,
+      "lon": -16.552963,
+      "outdoorSeating": true,
+      "openingHours": "12:00-00:00"
+    },
+    {
+      "id": "node/6015425036",
+      "name": "El Draguillo",
+      "kind": "bar",
+      "lat": 28.436573,
+      "lon": -16.304258,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038402",
+      "name": "El Eolio",
+      "kind": "pub",
+      "lat": 28.391088,
+      "lon": -16.580364,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2699809778",
+      "name": "El Faro de Orchilla",
+      "kind": "bar",
+      "lat": 28.467867,
+      "lon": -16.263034,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2562528951",
+      "name": "El Galápago",
+      "kind": "bar",
+      "lat": 28.461553,
+      "lon": -16.27375,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038668",
+      "name": "El Guanche",
+      "kind": "bar",
+      "lat": 28.445782,
+      "lon": -16.367022,
+      "outdoorSeating": false,
+      "openingHours": "Th off"
+    },
+    {
+      "id": "node/903039621",
+      "name": "El Guanche",
+      "kind": "bar",
+      "lat": 28.378974,
+      "lon": -16.694628,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886089811",
+      "name": "El Güiro",
+      "kind": "pub",
+      "lat": 28.416935,
+      "lon": -16.546311,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4328337047",
+      "name": "El Jangar",
+      "kind": "pub",
+      "lat": 28.46977,
+      "lon": -16.247694,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/903037485",
+      "name": "El Junquito",
+      "kind": "bar",
+      "lat": 28.225344,
+      "lon": -16.788037,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1765109861",
+      "name": "El Meson",
+      "kind": "bar",
+      "lat": 28.055114,
+      "lon": -16.733022,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1386021010",
+      "name": "El Morocho",
+      "kind": "bar",
+      "lat": 28.448388,
+      "lon": -16.358585,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2079194480",
+      "name": "El Muelle",
+      "kind": "bar",
+      "lat": 28.417649,
+      "lon": -16.551017,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2444664543",
+      "name": "El Muellito",
+      "kind": "bar",
+      "lat": 28.504196,
+      "lon": -16.191735,
+      "outdoorSeating": true,
+      "openingHours": "Mo-Sa 06:00-21:00; Su 06:00-14:00"
+    },
+    {
+      "id": "node/10131026780",
+      "name": "El Museo",
+      "kind": "pub",
+      "lat": 28.402873,
+      "lon": -16.578292,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5301047621",
+      "name": "El Nautico Terrace",
+      "kind": "bar",
+      "lat": 28.025446,
+      "lon": -16.603084,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1072511680",
+      "name": "El Normandy",
+      "kind": "pub",
+      "lat": 28.23916,
+      "lon": -16.841104,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1280357087",
+      "name": "El Obrero",
+      "kind": "bar",
+      "lat": 28.201112,
+      "lon": -16.82729,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2622759463",
+      "name": "El Otro",
+      "kind": "bar",
+      "lat": 28.484122,
+      "lon": -16.314458,
+      "outdoorSeating": false,
+      "street": "Calle Elias Serrat Rafols",
+      "place": "San Cristobal de La Laguna"
+    },
+    {
+      "id": "node/903040072",
+      "name": "El Parralito",
+      "kind": "bar",
+      "lat": 28.380598,
+      "lon": -16.684912,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3082022114",
+      "name": "El Peñon",
+      "kind": "bar",
+      "lat": 28.41576,
+      "lon": -16.555963,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039996",
+      "name": "El Pepito",
+      "kind": "bar",
+      "lat": 28.398082,
+      "lon": -16.575666,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2431129916",
+      "name": "El Pescador II",
+      "kind": "pub",
+      "lat": 28.50912,
+      "lon": -16.421334,
+      "outdoorSeating": false,
+      "street": "Calle Principal Prix",
+      "place": "Tacoronte"
+    },
+    {
+      "id": "node/5280305920",
+      "name": "El Pino",
+      "kind": "bar",
+      "lat": 28.397852,
+      "lon": -16.579748,
+      "outdoorSeating": false,
+      "openingHours": "We-Su 12:00-23:00; Mo,Tu off"
+    },
+    {
+      "id": "node/2498397813",
+      "name": "El Platillo Volante",
+      "kind": "bar",
+      "lat": 28.467725,
+      "lon": -16.249529,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2585294798",
+      "name": "El Polizón",
+      "kind": "bar",
+      "lat": 28.128271,
+      "lon": -16.757429,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792885799",
+      "name": "El Postre",
+      "kind": "bar",
+      "lat": 28.489987,
+      "lon": -16.354329,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3212110598",
+      "name": "El Puente",
+      "kind": "bar",
+      "lat": 28.536214,
+      "lon": -16.358619,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039294",
+      "name": "El Pulpo",
+      "kind": "bar",
+      "lat": 28.362885,
+      "lon": -16.371157,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1230356221",
+      "name": "El Rincón de Antonio",
+      "kind": "pub",
+      "lat": 28.247226,
+      "lon": -16.841185,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/6050932512",
+      "name": "El Rincón de Manolo",
+      "kind": "pub",
+      "lat": 28.401834,
+      "lon": -16.331359,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6905395309",
+      "name": "El Rincón de Palomares",
+      "kind": "pub",
+      "lat": 28.441826,
+      "lon": -16.317023,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/297739723",
+      "name": "El Risco",
+      "kind": "pub",
+      "lat": 28.322959,
+      "lon": -16.788289,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/545892502",
+      "name": "El Rodeo",
+      "kind": "bar",
+      "lat": 28.379971,
+      "lon": -16.61879,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2503316626",
+      "name": "El Rosario",
+      "kind": "bar",
+      "lat": 28.443048,
+      "lon": -16.301191,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1065182272",
+      "name": "El Rubio",
+      "kind": "bar",
+      "lat": 28.375576,
+      "lon": -16.795963,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/545314155",
+      "name": "El Saucito",
+      "kind": "bar",
+      "lat": 28.394274,
+      "lon": -16.642457,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1236519854",
+      "name": "El Tejadito",
+      "kind": "bar",
+      "lat": 28.397531,
+      "lon": -16.514702,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1180835809",
+      "name": "El Tinglado",
+      "kind": "bar",
+      "lat": 28.417273,
+      "lon": -16.50343,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3724356339",
+      "name": "El Toque",
+      "kind": "bar",
+      "lat": 28.24111,
+      "lon": -16.797498,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11494332780",
+      "name": "El Tortillazo",
+      "kind": "bar",
+      "lat": 28.471421,
+      "lon": -16.247404,
+      "outdoorSeating": false,
+      "place": "Santa Cruz de Tenerife",
+      "website": "https://www.siganbailando.com/#/tortillazo",
+      "openingHours": "Mo-Fr 08:00-00:00; Sa 09:00-02:00; Su 09:00-12:00"
+    },
+    {
+      "id": "node/903037881",
+      "name": "El Tranvia",
+      "kind": "bar",
+      "lat": 28.476654,
+      "lon": -16.415199,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903040066",
+      "name": "El Volante",
+      "kind": "bar",
+      "lat": 28.140189,
+      "lon": -16.756778,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7019091060",
+      "name": "El Zurrón",
+      "kind": "pub",
+      "lat": 28.440205,
+      "lon": -16.312967,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886103168",
+      "name": "Elements",
+      "kind": "bar",
+      "lat": 28.417593,
+      "lon": -16.553079,
+      "outdoorSeating": false,
+      "openingHours": "We-Sa 19:00-01:00"
+    },
+    {
+      "id": "node/1280357111",
+      "name": "Elias",
+      "kind": "bar",
+      "lat": 28.200987,
+      "lon": -16.82722,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8956790356",
+      "name": "ElOtro Bar",
+      "kind": "bar",
+      "lat": 28.473506,
+      "lon": -16.252485,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9563257930",
+      "name": "Elvis",
+      "kind": "bar",
+      "lat": 28.082637,
+      "lon": -16.735184,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886103068",
+      "name": "En el Lugar de Siempre",
+      "kind": "bar",
+      "lat": 28.415745,
+      "lon": -16.552893,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/903037884",
+      "name": "En Familia",
+      "kind": "bar",
+      "lat": 28.071601,
+      "lon": -16.556131,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886088049",
+      "name": "Enlame",
+      "kind": "bar",
+      "lat": 28.416857,
+      "lon": -16.546541,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2589481366",
+      "name": "Envy Cocktail Lounge",
+      "kind": "bar",
+      "lat": 28.065877,
+      "lon": -16.732212,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3093307017",
+      "name": "Es-Kina",
+      "kind": "bar",
+      "lat": 28.354472,
+      "lon": -16.370535,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5273601951",
+      "name": "Esperanza",
+      "kind": "bar",
+      "lat": 28.374266,
+      "lon": -16.653248,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2589481369",
+      "name": "Evolution",
+      "kind": "bar",
+      "lat": 28.065787,
+      "lon": -16.732169,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3812884077",
+      "name": "Exiles",
+      "kind": "pub",
+      "lat": 28.011547,
+      "lon": -16.641118,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1519345645",
+      "name": "Exotica",
+      "kind": "bar",
+      "lat": 28.08511,
+      "lon": -16.736255,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7055044617",
+      "name": "Faces Of Ireland",
+      "kind": "bar",
+      "lat": 28.079796,
+      "lon": -16.731221,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792886101",
+      "name": "Fantastica",
+      "kind": "bar",
+      "lat": 28.488546,
+      "lon": -16.316576,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2074882495",
+      "name": "Felix",
+      "kind": "bar",
+      "lat": 28.473497,
+      "lon": -16.43023,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1516851376",
+      "name": "Fiji Beach Club",
+      "kind": "bar",
+      "lat": 28.084618,
+      "lon": -16.736469,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1509275668",
+      "name": "Flashpoint",
+      "kind": "bar",
+      "lat": 28.041688,
+      "lon": -16.542447,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7149311324",
+      "name": "Flynn and Flanagan",
+      "kind": "bar",
+      "lat": 28.081726,
+      "lon": -16.732386,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1809431474",
+      "name": "Foodavenue",
+      "kind": "pub",
+      "lat": 28.09397,
+      "lon": -16.724741,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1072472463",
+      "name": "Francy's Bar",
+      "kind": "pub",
+      "lat": 28.239276,
+      "lon": -16.844018,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1505366299",
+      "name": "Friends",
+      "kind": "bar",
+      "lat": 28.029001,
+      "lon": -16.601273,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8094537018",
+      "name": "Friends of the ocean Surf center",
+      "kind": "bar",
+      "lat": 28.060694,
+      "lon": -16.733905,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2074881912",
+      "name": "Frontera",
+      "kind": "bar",
+      "lat": 28.475152,
+      "lon": -16.418903,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3068902674",
+      "name": "Fu Cafe",
+      "kind": "biergarten",
+      "lat": 28.410285,
+      "lon": -16.536712,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Fr 08:00-23:00; Sa,Su 10:00-23:00"
+    },
+    {
+      "id": "node/2503316631",
+      "name": "Fusion Burger",
+      "kind": "pub",
+      "lat": 28.435231,
+      "lon": -16.308026,
+      "outdoorSeating": false,
+      "openingHours": "Tu-Su 07:00-23:00"
+    },
+    {
+      "id": "node/7567780445",
+      "name": "Gaffers Sports Bar",
+      "kind": "bar",
+      "lat": 28.0656,
+      "lon": -16.727949,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6638435014",
+      "name": "Galeria",
+      "kind": "bar",
+      "lat": 28.078712,
+      "lon": -16.727828,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2589520233",
+      "name": "Galli Gastro Pub",
+      "kind": "bar",
+      "lat": 28.078369,
+      "lon": -16.729231,
+      "outdoorSeating": false,
+      "website": "http://galligastropub.com"
+    },
+    {
+      "id": "node/4496755852",
+      "name": "Gambrinus",
+      "kind": "bar",
+      "lat": 28.047712,
+      "lon": -16.578156,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9864753266",
+      "name": "Gara",
+      "kind": "bar",
+      "lat": 28.372708,
+      "lon": -16.764548,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5278139309",
+      "name": "Garajonay",
+      "kind": "bar",
+      "lat": 28.387596,
+      "lon": -16.584584,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/886089660",
+      "name": "Garapa",
+      "kind": "pub",
+      "lat": 28.413733,
+      "lon": -16.539104,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2598472353",
+      "name": "García",
+      "kind": "bar",
+      "lat": 28.447624,
+      "lon": -16.297569,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2504817703",
+      "name": "Gastro Vicé",
+      "kind": "pub",
+      "lat": 28.463861,
+      "lon": -16.253628,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10100867875",
+      "name": "Gastrobar 54",
+      "kind": "bar",
+      "lat": 28.466446,
+      "lon": -16.251052,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/310631553",
+      "name": "Giola Bar",
+      "kind": "bar",
+      "lat": 28.055969,
+      "lon": -16.72537,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6557636448",
+      "name": "Gran Parada",
+      "kind": "pub",
+      "lat": 28.236386,
+      "lon": -16.4419,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1505366318",
+      "name": "Grandee O'Donnell",
+      "kind": "pub",
+      "lat": 28.028992,
+      "lon": -16.610745,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9588528759",
+      "name": "Granero La Laguna",
+      "kind": "pub",
+      "lat": 28.482947,
+      "lon": -16.315203,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5901578317",
+      "name": "Green Corner Pub",
+      "kind": "pub",
+      "lat": 28.244309,
+      "lon": -16.840952,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/588146593",
+      "name": "Guachinche",
+      "kind": "pub",
+      "lat": 28.341335,
+      "lon": -16.433594,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4666236890",
+      "name": "Guachinche",
+      "kind": "bar",
+      "lat": 28.131667,
+      "lon": -16.604903,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2504461944",
+      "name": "Guachinche el Calderito",
+      "kind": "bar",
+      "lat": 28.444554,
+      "lon": -16.300676,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5407230653",
+      "name": "Guachinche el Guayero",
+      "kind": "pub",
+      "lat": 28.442318,
+      "lon": -16.33372,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4733308521",
+      "name": "Guachinche Julián",
+      "kind": "bar",
+      "lat": 28.414907,
+      "lon": -16.500259,
+      "outdoorSeating": false,
+      "street": "Calle la Cepa",
+      "openingHours": "Th-Su 12:30-17:00, 19:00-21:30"
+    },
+    {
+      "id": "node/3097155343",
+      "name": "Guamá",
+      "kind": "bar",
+      "lat": 28.470582,
+      "lon": -16.249812,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2554352061",
+      "name": "Habana",
+      "kind": "bar",
+      "lat": 28.20213,
+      "lon": -16.827869,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13238333995",
+      "name": "Happy Days",
+      "kind": "pub",
+      "lat": 28.051822,
+      "lon": -16.707698,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/957014906",
+      "name": "Harveys",
+      "kind": "bar",
+      "lat": 28.055644,
+      "lon": -16.730858,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/504745279",
+      "name": "Havanna Bar",
+      "kind": "bar",
+      "lat": 28.061224,
+      "lon": -16.727508,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7242370733",
+      "name": "Hayal",
+      "kind": "bar",
+      "lat": 28.082068,
+      "lon": -16.734946,
+      "outdoorSeating": false,
+      "street": "Calle Valencia"
+    },
+    {
+      "id": "node/11228653979",
+      "name": "Healthy food & drinks \"Bar Peloton\"",
+      "kind": "bar",
+      "lat": 28.082921,
+      "lon": -16.723513,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1517550082",
+      "name": "Heigl´s No1",
+      "kind": "bar",
+      "lat": 28.087381,
+      "lon": -16.737671,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792891054",
+      "name": "Hermano Pedro",
+      "kind": "bar",
+      "lat": 28.061201,
+      "lon": -16.734219,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6042695385",
+      "name": "Hermanos Torres",
+      "kind": "pub",
+      "lat": 28.442287,
+      "lon": -16.317127,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6040223303",
+      "name": "Hespérides",
+      "kind": "pub",
+      "lat": 28.435955,
+      "lon": -16.316587,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3724356348",
+      "name": "HHH",
+      "kind": "bar",
+      "lat": 28.213233,
+      "lon": -16.781872,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13620249375",
+      "name": "Highland Paddy",
+      "kind": "bar",
+      "lat": 28.244341,
+      "lon": -16.840668,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/5792891056",
+      "name": "Hollands",
+      "kind": "bar",
+      "lat": 28.060917,
+      "lon": -16.733664,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037765",
+      "name": "Hortensia",
+      "kind": "bar",
+      "lat": 28.522632,
+      "lon": -16.342307,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1629836510",
+      "name": "Ibrox bar",
+      "kind": "pub",
+      "lat": 28.073523,
+      "lon": -16.731502,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6725246392",
+      "name": "Icatri",
+      "kind": "bar",
+      "lat": 28.367571,
+      "lon": -16.363359,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2558226541",
+      "name": "Imperial",
+      "kind": "bar",
+      "lat": 28.467643,
+      "lon": -16.261224,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6757624387",
+      "name": "Infinity",
+      "kind": "bar",
+      "lat": 28.18682,
+      "lon": -16.818892,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7054998644",
+      "name": "Irish Rover",
+      "kind": "bar",
+      "lat": 28.078922,
+      "lon": -16.731888,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903036850",
+      "name": "Isaac",
+      "kind": "bar",
+      "lat": 28.514166,
+      "lon": -16.304676,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8281636890",
+      "name": "Isabella",
+      "kind": "pub",
+      "lat": 28.469511,
+      "lon": -16.248173,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2504461955",
+      "name": "J & Parada",
+      "kind": "bar",
+      "lat": 28.447756,
+      "lon": -16.288971,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2587268890",
+      "name": "J.4",
+      "kind": "bar",
+      "lat": 28.488473,
+      "lon": -16.322452,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11575119752",
+      "name": "Jade's",
+      "kind": "pub",
+      "lat": 28.048066,
+      "lon": -16.710435,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886088078",
+      "name": "Jamaica",
+      "kind": "bar",
+      "lat": 28.413108,
+      "lon": -16.557041,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1097743386",
+      "name": "James",
+      "kind": "bar",
+      "lat": 28.08061,
+      "lon": -16.726309,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3436972029",
+      "name": "James's Place",
+      "kind": "bar",
+      "lat": 28.1022,
+      "lon": -16.757153,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2558019366",
+      "name": "Jomaro",
+      "kind": "bar",
+      "lat": 28.460871,
+      "lon": -16.271885,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1977357854",
+      "name": "José Cañón",
+      "kind": "bar",
+      "lat": 28.555253,
+      "lon": -16.248317,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5278139287",
+      "name": "Jose Minca",
+      "kind": "bar",
+      "lat": 28.380347,
+      "lon": -16.583586,
+      "outdoorSeating": true,
+      "openingHours": "PH,Mo-Su 06:00-02:00"
+    },
+    {
+      "id": "node/301235753",
+      "name": "Josefa",
+      "kind": "bar",
+      "lat": 28.518183,
+      "lon": -16.29768,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9474325604",
+      "name": "Juanito",
+      "kind": "bar",
+      "lat": 28.235609,
+      "lon": -16.840944,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/929267514",
+      "name": "Juncar Drago",
+      "kind": "bar",
+      "lat": 28.38857,
+      "lon": -16.511634,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7143223016",
+      "name": "Kalani Shisha Bar",
+      "kind": "bar",
+      "lat": 28.087197,
+      "lon": -16.725577,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9138403054",
+      "name": "Kamaleón",
+      "kind": "bar",
+      "lat": 28.415244,
+      "lon": -16.550385,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886090052",
+      "name": "Kari",
+      "kind": "bar",
+      "lat": 28.411927,
+      "lon": -16.556933,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6337520155",
+      "name": "Kasino",
+      "kind": "bar",
+      "lat": 28.086004,
+      "lon": -16.735474,
+      "outdoorSeating": true,
+      "street": "Calle Londres"
+    },
+    {
+      "id": "node/4648271290",
+      "name": "kawa",
+      "kind": "bar",
+      "lat": 28.416614,
+      "lon": -16.546511,
+      "outdoorSeating": false,
+      "street": "la hoya"
+    },
+    {
+      "id": "node/886103097",
+      "name": "Kefran",
+      "kind": "bar",
+      "lat": 28.413906,
+      "lon": -16.55303,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1378521970",
+      "name": "Kilómetro 5",
+      "kind": "bar",
+      "lat": 28.456351,
+      "lon": -16.361815,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7149341309",
+      "name": "Kingston Reggae Bar",
+      "kind": "bar",
+      "lat": 28.08134,
+      "lon": -16.732932,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9662830846",
+      "name": "Kiosko La Luz",
+      "kind": "bar",
+      "lat": 28.365583,
+      "lon": -16.817367,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/3219910776",
+      "name": "Kippisbaari",
+      "kind": "pub",
+      "lat": 28.060565,
+      "lon": -16.733366,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 19:00-03:00"
+    },
+    {
+      "id": "node/1097743431",
+      "name": "Kö Pi Avenida",
+      "kind": "bar",
+      "lat": 28.41732,
+      "lon": -16.543784,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792895432",
+      "name": "Kombacher Inm",
+      "kind": "bar",
+      "lat": 28.415139,
+      "lon": -16.538111,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6727029786",
+      "name": "Kulto al pintxo",
+      "kind": "bar",
+      "lat": 28.465804,
+      "lon": -16.248219,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5182250921",
+      "name": "La Alcalaina Tapas",
+      "kind": "pub",
+      "lat": 28.468884,
+      "lon": -16.248475,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792895433",
+      "name": "La Alpissa",
+      "kind": "bar",
+      "lat": 28.414254,
+      "lon": -16.542435,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903036660",
+      "name": "La Barca",
+      "kind": "bar",
+      "lat": 28.397475,
+      "lon": -16.578047,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6976210312",
+      "name": "La Bodega de Manuel",
+      "kind": "bar",
+      "lat": 28.46288,
+      "lon": -16.252518,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/4356700789",
+      "name": "La bodeguilla",
+      "kind": "bar",
+      "lat": 28.240412,
+      "lon": -16.838403,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039435",
+      "name": "La Botica",
+      "kind": "bar",
+      "lat": 28.480698,
+      "lon": -16.412459,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6236876812",
+      "name": "La Cabra del Sur",
+      "kind": "pub",
+      "lat": 28.049008,
+      "lon": -16.611835,
+      "outdoorSeating": false,
+      "street": "Avenida Modesto Hernández González",
+      "place": "Las Chafiras",
+      "openingHours": "Mo-Sa 08:00-22:00"
+    },
+    {
+      "id": "node/903039542",
+      "name": "La Caldera",
+      "kind": "bar",
+      "lat": 28.36756,
+      "lon": -16.834286,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1245566209",
+      "name": "La Cascada",
+      "kind": "bar",
+      "lat": 28.381083,
+      "lon": -16.678338,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2558019369",
+      "name": "La Casita de Claudio",
+      "kind": "bar",
+      "lat": 28.459633,
+      "lon": -16.261213,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038064",
+      "name": "La Churuata",
+      "kind": "bar",
+      "lat": 28.355649,
+      "lon": -16.715039,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4357280092",
+      "name": "La Cla",
+      "kind": "bar",
+      "lat": 28.415068,
+      "lon": -16.536096,
+      "outdoorSeating": false,
+      "street": "Calle Aceviño",
+      "website": "https://laclaterraza.es",
+      "openingHours": "Mo-Su 18:00-02:00"
+    },
+    {
+      "id": "node/4374641789",
+      "name": "La Cockteleria",
+      "kind": "bar",
+      "lat": 28.072747,
+      "lon": -16.731834,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886090236",
+      "name": "La Colmena",
+      "kind": "pub",
+      "lat": 28.416873,
+      "lon": -16.546493,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5468044968",
+      "name": "La Costa",
+      "kind": "bar",
+      "lat": 28.225355,
+      "lon": -16.838362,
+      "outdoorSeating": false,
+      "street": "Calle Pájaro Canario"
+    },
+    {
+      "id": "node/1386021278",
+      "name": "La Cuevita",
+      "kind": "bar",
+      "lat": 28.451069,
+      "lon": -16.366794,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038871",
+      "name": "La Diana",
+      "kind": "bar",
+      "lat": 28.378575,
+      "lon": -16.695652,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4869794361",
+      "name": "La Editorial",
+      "kind": "bar",
+      "lat": 28.415565,
+      "lon": -16.550665,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/544548145",
+      "name": "La Ermica",
+      "kind": "pub",
+      "lat": 28.392691,
+      "lon": -16.628884,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2500441537",
+      "name": "La Esquina",
+      "kind": "bar",
+      "lat": 28.462674,
+      "lon": -16.253384,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/901085903",
+      "name": "La Estación",
+      "kind": "bar",
+      "lat": 28.045188,
+      "lon": -16.53711,
+      "outdoorSeating": false,
+      "street": "Calle Granadilla",
+      "openingHours": "Mo-Th 08:30-23:00; Fr-Su 08:30-23:30"
+    },
+    {
+      "id": "node/10312910009",
+      "name": "La Estrella",
+      "kind": "pub",
+      "lat": 28.533823,
+      "lon": -16.364007,
+      "outdoorSeating": false,
+      "street": "Calle Felipe Castillo",
+      "openingHours": "Mo-Su 09:00-21:00"
+    },
+    {
+      "id": "node/5754402155",
+      "name": "La Flaca",
+      "kind": "bar",
+      "lat": 28.085265,
+      "lon": -16.732191,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1311585626",
+      "name": "La Fragata",
+      "kind": "bar",
+      "lat": 28.41745,
+      "lon": -16.550641,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10736050353",
+      "name": "La Gran Aerpera",
+      "kind": "bar",
+      "lat": 28.373567,
+      "lon": -16.709847,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2503316635",
+      "name": "La Gran Vía",
+      "kind": "bar",
+      "lat": 28.441762,
+      "lon": -16.302062,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3664976427",
+      "name": "La Granja",
+      "kind": "bar",
+      "lat": 28.462585,
+      "lon": -16.26415,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/1517550380",
+      "name": "La Guagua",
+      "kind": "bar",
+      "lat": 28.087004,
+      "lon": -16.737281,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11994822132",
+      "name": "La Guinda Chill Out by Bluesea",
+      "kind": "bar",
+      "lat": 28.415771,
+      "lon": -16.53546,
+      "outdoorSeating": false,
+      "street": "Calle Aceviño",
+      "place": "Puerto de la Cruz",
+      "openingHours": "Mo-Su 17:00-01:00"
+    },
+    {
+      "id": "node/12542602843",
+      "name": "La Guiri",
+      "kind": "bar",
+      "lat": 28.466109,
+      "lon": -16.249635,
+      "outdoorSeating": false,
+      "street": "Calle Clavel",
+      "openingHours": "Th-Su 19:00-02:00"
+    },
+    {
+      "id": "node/5580445708",
+      "name": "La Gula",
+      "kind": "bar",
+      "lat": 28.461149,
+      "lon": -16.262078,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1564423125",
+      "name": "La Hacienda",
+      "kind": "bar",
+      "lat": 28.365751,
+      "lon": -16.817397,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12099403457",
+      "name": "La jefa",
+      "kind": "bar",
+      "lat": 28.463073,
+      "lon": -16.264216,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792862470",
+      "name": "La Ladera",
+      "kind": "bar",
+      "lat": 28.367777,
+      "lon": -16.707434,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3097155352",
+      "name": "La Llave",
+      "kind": "bar",
+      "lat": 28.473006,
+      "lon": -16.248321,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792895856",
+      "name": "La Luna",
+      "kind": "bar",
+      "lat": 28.413483,
+      "lon": -16.541496,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903040027",
+      "name": "La Luz",
+      "kind": "bar",
+      "lat": 28.365543,
+      "lon": -16.81785,
+      "outdoorSeating": true,
+      "street": "Calle Félix Benítez de Lugo",
+      "place": "Los Silos",
+      "openingHours": "Tu-Sa 06:00-23:00"
+    },
+    {
+      "id": "node/903037873",
+      "name": "La Manigua",
+      "kind": "bar",
+      "lat": 28.478388,
+      "lon": -16.243968,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6738950101",
+      "name": "La Marea",
+      "kind": "bar",
+      "lat": 28.394117,
+      "lon": -16.633521,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/544548133",
+      "name": "La Marea",
+      "kind": "bar",
+      "lat": 28.394111,
+      "lon": -16.633554,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/6354375962",
+      "name": "La Mareta",
+      "kind": "bar",
+      "lat": 28.051145,
+      "lon": -16.717567,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6040210498",
+      "name": "La Monja",
+      "kind": "pub",
+      "lat": 28.435559,
+      "lon": -16.315368,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5596064349",
+      "name": "La Nasa",
+      "kind": "bar",
+      "lat": 28.457562,
+      "lon": -16.292936,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5520941179",
+      "name": "La Nueva Tasca",
+      "kind": "pub",
+      "lat": 28.31543,
+      "lon": -16.411048,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12311625035",
+      "name": "La Palma",
+      "kind": "bar",
+      "lat": 28.416277,
+      "lon": -16.545954,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2244774532",
+      "name": "La Parada",
+      "kind": "bar",
+      "lat": 28.370239,
+      "lon": -16.848439,
+      "outdoorSeating": false,
+      "street": "Calle Cancela",
+      "place": "Buenavista del Norte"
+    },
+    {
+      "id": "node/3641503795",
+      "name": "La Perrera",
+      "kind": "bar",
+      "lat": 28.468129,
+      "lon": -16.254111,
+      "outdoorSeating": false,
+      "street": "Calle Jesús Nazareno"
+    },
+    {
+      "id": "node/2108670532",
+      "name": "La Piedad",
+      "kind": "bar",
+      "lat": 28.3838,
+      "lon": -16.52188,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792886047",
+      "name": "La Posada",
+      "kind": "bar",
+      "lat": 28.48909,
+      "lon": -16.315641,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038703",
+      "name": "La Posada del Drago",
+      "kind": "pub",
+      "lat": 28.367739,
+      "lon": -16.720904,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 09:00-20:00"
+    },
+    {
+      "id": "node/2558019383",
+      "name": "La Prince",
+      "kind": "bar",
+      "lat": 28.461004,
+      "lon": -16.267475,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3157693847",
+      "name": "La Reunión",
+      "kind": "bar",
+      "lat": 28.404137,
+      "lon": -16.551649,
+      "outdoorSeating": true,
+      "street": "Camino San Antonio",
+      "place": "Puerto de la Cruz",
+      "openingHours": "Mo 08:00-22:00; We-Sa 09:00-23:30; Su off"
+    },
+    {
+      "id": "node/9377743028",
+      "name": "La Salita",
+      "kind": "bar",
+      "lat": 28.46752,
+      "lon": -16.248806,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/5792894655",
+      "name": "La Sangría",
+      "kind": "bar",
+      "lat": 28.244296,
+      "lon": -16.841178,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/479184988",
+      "name": "La Sortija",
+      "kind": "bar",
+      "lat": 28.408694,
+      "lon": -16.548002,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9496619921",
+      "name": "La tapita",
+      "kind": "bar",
+      "lat": 28.20153,
+      "lon": -16.827183,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792886496",
+      "name": "La Tasca de los Patos",
+      "kind": "bar",
+      "lat": 28.489134,
+      "lon": -16.315758,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792894353",
+      "name": "La Tasquita",
+      "kind": "bar",
+      "lat": 28.367719,
+      "lon": -16.710532,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5280312155",
+      "name": "La Tasquita de Deli",
+      "kind": "pub",
+      "lat": 28.375152,
+      "lon": -16.58335,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Tu12:00-24:00; Th-Su 12:00-24:00"
+    },
+    {
+      "id": "node/7243138179",
+      "name": "La Terraza House",
+      "kind": "bar",
+      "lat": 28.081481,
+      "lon": -16.73584,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1447196576",
+      "name": "La Terrazza Del Mar",
+      "kind": "bar",
+      "lat": 28.070253,
+      "lon": -16.732326,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5124483622",
+      "name": "La Tronja",
+      "kind": "bar",
+      "lat": 28.490596,
+      "lon": -16.318482,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6740264089",
+      "name": "La Venta",
+      "kind": "bar",
+      "lat": 28.180175,
+      "lon": -16.816838,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8074822554",
+      "name": "La Ventita del Roque",
+      "kind": "bar",
+      "lat": 28.556909,
+      "lon": -16.264493,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039464",
+      "name": "La Vinagrera",
+      "kind": "bar",
+      "lat": 28.409009,
+      "lon": -16.567179,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6740263987",
+      "name": "La Vinoteca",
+      "kind": "bar",
+      "lat": 28.18019,
+      "lon": -16.817447,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1528342247",
+      "name": "Lagos",
+      "kind": "bar",
+      "lat": 28.086831,
+      "lon": -16.73601,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3593183980",
+      "name": "Larandela",
+      "kind": "bar",
+      "lat": 28.296016,
+      "lon": -16.373102,
+      "outdoorSeating": false,
+      "openingHours": "We-Su 11:30-23:00"
+    },
+    {
+      "id": "node/2504817706",
+      "name": "Las Cazuelitas",
+      "kind": "bar",
+      "lat": 28.463793,
+      "lon": -16.252813,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2972804990",
+      "name": "Las Tejas Verdes",
+      "kind": "pub",
+      "lat": 28.415819,
+      "lon": -16.553006,
+      "outdoorSeating": false,
+      "street": "Calle Puerto Viejo"
+    },
+    {
+      "id": "node/3097155356",
+      "name": "Las Tres Rosas",
+      "kind": "pub",
+      "lat": 28.472356,
+      "lon": -16.248995,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/470328529",
+      "name": "Las Vintas",
+      "kind": "bar",
+      "lat": 28.366645,
+      "lon": -16.745243,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886103293",
+      "name": "Lava",
+      "kind": "pub",
+      "lat": 28.413215,
+      "lon": -16.541766,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6644434318",
+      "name": "Lazakola",
+      "kind": "bar",
+      "lat": 28.079576,
+      "lon": -16.726904,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/252514936",
+      "name": "Le Club",
+      "kind": "bar",
+      "lat": 28.087084,
+      "lon": -16.737808,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1519370483",
+      "name": "Le Club Beach Club",
+      "kind": "bar",
+      "lat": 28.086378,
+      "lon": -16.737328,
+      "outdoorSeating": false,
+      "website": "https://www.leclubtenerife.com/"
+    },
+    {
+      "id": "node/1097743376",
+      "name": "Le Oveja Negra",
+      "kind": "pub",
+      "lat": 28.057354,
+      "lon": -16.722931,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3665052828",
+      "name": "Leffe",
+      "kind": "bar",
+      "lat": 28.462475,
+      "lon": -16.263643,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/3021769224",
+      "name": "Legends",
+      "kind": "bar",
+      "lat": 28.228787,
+      "lon": -16.840631,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/1505366362",
+      "name": "Legends Bar",
+      "kind": "bar",
+      "lat": 28.02902,
+      "lon": -16.611258,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1492872207",
+      "name": "Limbo",
+      "kind": "pub",
+      "lat": 28.414636,
+      "lon": -16.550186,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4088714048",
+      "name": "Limbo pub",
+      "kind": "bar",
+      "lat": 28.484352,
+      "lon": -16.314856,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/262127109",
+      "name": "Linekers Lounge",
+      "kind": "pub",
+      "lat": 28.065464,
+      "lon": -16.73042,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792894255",
+      "name": "Lomo Blanco",
+      "kind": "bar",
+      "lat": 28.368942,
+      "lon": -16.701611,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11500871538",
+      "name": "Lone Star",
+      "kind": "bar",
+      "lat": 28.470601,
+      "lon": -16.247554,
+      "outdoorSeating": false,
+      "street": "Avenida Francisco La Roche",
+      "place": "Santa Cruz de Tenerife"
+    },
+    {
+      "id": "node/2596429054",
+      "name": "Los Aceviños",
+      "kind": "bar",
+      "lat": 28.435792,
+      "lon": -16.307795,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/310631569",
+      "name": "Los Amigos",
+      "kind": "bar",
+      "lat": 28.056063,
+      "lon": -16.725284,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037868",
+      "name": "Los Amigos",
+      "kind": "bar",
+      "lat": 28.099749,
+      "lon": -16.616128,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/668627909",
+      "name": "Los Bailaderos",
+      "kind": "pub",
+      "lat": 28.34354,
+      "lon": -16.876762,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/903037525",
+      "name": "Los Camioneros",
+      "kind": "bar",
+      "lat": 28.392009,
+      "lon": -16.624052,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6357939435",
+      "name": "Los Cazadores",
+      "kind": "bar",
+      "lat": 28.155647,
+      "lon": -16.6377,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037112",
+      "name": "Los Chicos del Valle",
+      "kind": "bar",
+      "lat": 28.392178,
+      "lon": -16.521886,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039781",
+      "name": "Los Churritos",
+      "kind": "bar",
+      "lat": 28.50356,
+      "lon": -16.192779,
+      "outdoorSeating": true,
+      "openingHours": "Mo-Fr 11:00-17:00; Sa,Su off"
+    },
+    {
+      "id": "node/2504461957",
+      "name": "Los Esperanceros",
+      "kind": "bar",
+      "lat": 28.448065,
+      "lon": -16.288338,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903958784",
+      "name": "Los Gorreros",
+      "kind": "bar",
+      "lat": 28.412353,
+      "lon": -16.557464,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5273601964",
+      "name": "Los Guanchos",
+      "kind": "bar",
+      "lat": 28.373983,
+      "lon": -16.651009,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/5814779823",
+      "name": "Los Moteros",
+      "kind": "bar",
+      "lat": 28.399549,
+      "lon": -16.3511,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2504461958",
+      "name": "Los Príncipes",
+      "kind": "bar",
+      "lat": 28.45243,
+      "lon": -16.285813,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/901085824",
+      "name": "Los Rechazos",
+      "kind": "bar",
+      "lat": 28.404998,
+      "lon": -16.521512,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2105973372",
+      "name": "Los Teques",
+      "kind": "bar",
+      "lat": 28.446447,
+      "lon": -16.365606,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1606297832",
+      "name": "Los Tilos",
+      "kind": "bar",
+      "lat": 28.439092,
+      "lon": -16.297136,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2493183905",
+      "name": "Los Tilos",
+      "kind": "bar",
+      "lat": 28.463423,
+      "lon": -16.254763,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5599987770",
+      "name": "Lua",
+      "kind": "bar",
+      "lat": 28.469986,
+      "lon": -16.250806,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037264",
+      "name": "Lucia",
+      "kind": "bar",
+      "lat": 28.380125,
+      "lon": -16.692926,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6738873521",
+      "name": "Lucia",
+      "kind": "bar",
+      "lat": 28.380139,
+      "lon": -16.69301,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038163",
+      "name": "Lucy",
+      "kind": "bar",
+      "lat": 28.16332,
+      "lon": -16.432641,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/313411014",
+      "name": "Mack's Bar",
+      "kind": "bar",
+      "lat": 28.052846,
+      "lon": -16.727551,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886089513",
+      "name": "Magec Kopas",
+      "kind": "bar",
+      "lat": 28.414368,
+      "lon": -16.552124,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12894216000",
+      "name": "Magnum",
+      "kind": "pub",
+      "lat": 28.415857,
+      "lon": -16.548903,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2558019389",
+      "name": "Majorán",
+      "kind": "bar",
+      "lat": 28.458974,
+      "lon": -16.262282,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037909",
+      "name": "Majuelo",
+      "kind": "bar",
+      "lat": 28.099773,
+      "lon": -16.616037,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/929266818",
+      "name": "Malagueña",
+      "kind": "bar",
+      "lat": 28.378336,
+      "lon": -16.510976,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1097743373",
+      "name": "Malibu",
+      "kind": "bar",
+      "lat": 28.079555,
+      "lon": -16.726739,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/481371080",
+      "name": "Mananui",
+      "kind": "pub",
+      "lat": 28.008921,
+      "lon": -16.638827,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/309519177",
+      "name": "Manfred's Soul Cafe",
+      "kind": "bar",
+      "lat": 28.04359,
+      "lon": -16.53533,
+      "outdoorSeating": true,
+      "street": "Avenida José Miguel Galván Bello",
+      "openingHours": "Mo-Fr,Su 08:30-02:00; Sa 10:00-02:00"
+    },
+    {
+      "id": "node/966082708",
+      "name": "Manneke Pis",
+      "kind": "pub",
+      "lat": 28.060664,
+      "lon": -16.7328,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6976210314",
+      "name": "Mapamundi",
+      "kind": "bar",
+      "lat": 28.462805,
+      "lon": -16.252546,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/5273601962",
+      "name": "Maria Angeles",
+      "kind": "bar",
+      "lat": 28.374246,
+      "lon": -16.651654,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5121850021",
+      "name": "Maria Tapas",
+      "kind": "bar",
+      "lat": 28.007018,
+      "lon": -16.661277,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 10:00-22:00, Mo-Fr 09:00-19:00"
+    },
+    {
+      "id": "node/2444666995",
+      "name": "Mary's Barraquitos",
+      "kind": "bar",
+      "lat": 28.503855,
+      "lon": -16.192251,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/12425859729",
+      "name": "Masas & Mas",
+      "kind": "bar",
+      "lat": 28.467387,
+      "lon": -16.250881,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6727040685",
+      "name": "Mavi",
+      "kind": "bar",
+      "lat": 28.465751,
+      "lon": -16.248253,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2587293653",
+      "name": "Mega Rock Cafe",
+      "kind": "pub",
+      "lat": 28.086566,
+      "lon": -16.734928,
+      "outdoorSeating": false,
+      "website": "http://www.megabowltenerife.com",
+      "openingHours": "Mo-Fr 12:00-24:00; Sa-Su 13:00-01:00"
+    },
+    {
+      "id": "node/903037396",
+      "name": "Meme",
+      "kind": "bar",
+      "lat": 28.412166,
+      "lon": -16.536936,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903036629",
+      "name": "Mencey",
+      "kind": "bar",
+      "lat": 28.270476,
+      "lon": -16.817214,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/318614927",
+      "name": "Mesa",
+      "kind": "bar",
+      "lat": 28.179903,
+      "lon": -16.803382,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6403980316",
+      "name": "Mezcla & Co",
+      "kind": "bar",
+      "lat": 28.051924,
+      "lon": -16.722197,
+      "outdoorSeating": false,
+      "street": "Avenida La Habana",
+      "place": "Los Cristianos",
+      "openingHours": "Mo-Th 13:00-16:00,18:00-02:00; Fr-Sa 13:00-16:00,18:00-23:30"
+    },
+    {
+      "id": "node/1601434215",
+      "name": "Mi Casa",
+      "kind": "bar",
+      "lat": 28.362998,
+      "lon": -16.39362,
+      "outdoorSeating": false,
+      "street": "Calle Agapito Torres Castro"
+    },
+    {
+      "id": "node/937701358",
+      "name": "Mi Hermano",
+      "kind": "bar",
+      "lat": 28.488192,
+      "lon": -16.322975,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038945",
+      "name": "Mi Niño",
+      "kind": "bar",
+      "lat": 28.397122,
+      "lon": -16.537508,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/244694120",
+      "name": "Mi Pueblo",
+      "kind": "bar",
+      "lat": 28.547722,
+      "lon": -16.296625,
+      "outdoorSeating": false,
+      "street": "Carretera del Batán",
+      "openingHours": "Tu off"
+    },
+    {
+      "id": "node/301235506",
+      "name": "Miguel",
+      "kind": "pub",
+      "lat": 28.484297,
+      "lon": -16.390052,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1857470562",
+      "name": "Miguel",
+      "kind": "bar",
+      "lat": 28.518966,
+      "lon": -16.387021,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1526402661",
+      "name": "Milhany",
+      "kind": "bar",
+      "lat": 28.082014,
+      "lon": -16.732822,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12880662604",
+      "name": "Minguis",
+      "kind": "pub",
+      "lat": 28.417123,
+      "lon": -16.546976,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5970209118",
+      "name": "Mini-tasca Lolo",
+      "kind": "bar",
+      "lat": 28.436613,
+      "lon": -16.307007,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3501243265",
+      "name": "MIPPA",
+      "kind": "bar",
+      "lat": 28.076999,
+      "lon": -16.559762,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792886046",
+      "name": "Mite Matu",
+      "kind": "pub",
+      "lat": 28.489287,
+      "lon": -16.316137,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1523060983",
+      "name": "Mogu",
+      "kind": "bar",
+      "lat": 28.090922,
+      "lon": -16.739141,
+      "outdoorSeating": false,
+      "website": "http://www.mogulounge.es/"
+    },
+    {
+      "id": "node/1447183714",
+      "name": "mojito's",
+      "kind": "bar",
+      "lat": 28.065965,
+      "lon": -16.730049,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11439151350",
+      "name": "Molly Malone",
+      "kind": "bar",
+      "lat": 28.417926,
+      "lon": -16.548841,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12311625029",
+      "name": "Mombasa",
+      "kind": "bar",
+      "lat": 28.41591,
+      "lon": -16.549652,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1674069363",
+      "name": "Mónica",
+      "kind": "bar",
+      "lat": 28.421046,
+      "lon": -16.320475,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1230356228",
+      "name": "Moniques",
+      "kind": "bar",
+      "lat": 28.246737,
+      "lon": -16.841898,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2572705790",
+      "name": "Montecarlo III",
+      "kind": "bar",
+      "lat": 28.46771,
+      "lon": -16.257145,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/313503916",
+      "name": "Moonlight Fun Pub",
+      "kind": "pub",
+      "lat": 28.083414,
+      "lon": -16.735226,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3664995225",
+      "name": "Moretti",
+      "kind": "bar",
+      "lat": 28.462565,
+      "lon": -16.263955,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4913376325",
+      "name": "MotArt café",
+      "kind": "bar",
+      "lat": 28.411539,
+      "lon": -16.559577,
+      "outdoorSeating": false,
+      "street": "Calle Manuel Yanes Barreto",
+      "place": "Puerto de la Cruz",
+      "openingHours": "Mo-Fr 10:30-22:00; Sa 10:30-22:30; Su 10:00-19:00; We,Th,PH off"
+    },
+    {
+      "id": "node/2497180454",
+      "name": "Mucho Gusto",
+      "kind": "bar",
+      "lat": 28.461583,
+      "lon": -16.256179,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/574536878",
+      "name": "Mundo",
+      "kind": "bar",
+      "lat": 28.213258,
+      "lon": -16.423561,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/312552971",
+      "name": "Murphy's Irish pub",
+      "kind": "pub",
+      "lat": 28.065771,
+      "lon": -16.730224,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7058446767",
+      "name": "Mythos",
+      "kind": "bar",
+      "lat": 28.069672,
+      "lon": -16.722672,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/9571636635",
+      "name": "Nara",
+      "kind": "pub",
+      "lat": 28.043992,
+      "lon": -16.535353,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5278139313",
+      "name": "Narciso",
+      "kind": "bar",
+      "lat": 28.388335,
+      "lon": -16.583927,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/1447900419",
+      "name": "Nashira",
+      "kind": "bar",
+      "lat": 28.084457,
+      "lon": -16.723055,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7153492803",
+      "name": "News Cafe",
+      "kind": "bar",
+      "lat": 28.084455,
+      "lon": -16.732682,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2703138306",
+      "name": "Nino",
+      "kind": "bar",
+      "lat": 28.313564,
+      "lon": -16.410953,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1097743432",
+      "name": "Noelia",
+      "kind": "bar",
+      "lat": 28.128215,
+      "lon": -16.756813,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2558019392",
+      "name": "Noelia",
+      "kind": "bar",
+      "lat": 28.461285,
+      "lon": -16.271167,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886089637",
+      "name": "Nuevo Robin Hood",
+      "kind": "pub",
+      "lat": 28.414944,
+      "lon": -16.54749,
+      "outdoorSeating": false,
+      "street": "Calle Valois",
+      "place": "Puerto de la Cruz"
+    },
+    {
+      "id": "node/4496755851",
+      "name": "O'Learys",
+      "kind": "bar",
+      "lat": 28.04742,
+      "lon": -16.578468,
+      "outdoorSeating": false,
+      "website": "https://olearys.es/tenerife-south-airport/"
+    },
+    {
+      "id": "node/903037141",
+      "name": "Oasis",
+      "kind": "bar",
+      "lat": 28.486439,
+      "lon": -16.237159,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2589481374",
+      "name": "Oasis Lounge Bar",
+      "kind": "bar",
+      "lat": 28.06568,
+      "lon": -16.732117,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12425896624",
+      "name": "Ocean Vibes",
+      "kind": "bar",
+      "lat": 28.009443,
+      "lon": -16.640843,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7141392260",
+      "name": "Old Friends Bar Tenerife",
+      "kind": "bar",
+      "lat": 28.073033,
+      "lon": -16.732431,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792899158",
+      "name": "Olivia",
+      "kind": "bar",
+      "lat": 28.414078,
+      "lon": -16.542544,
+      "outdoorSeating": false,
+      "openingHours": "Mo,Tu,Th 18:00-22:00; Fr,Sa 12:00-22:00; We,Su off"
+    },
+    {
+      "id": "node/12425896627",
+      "name": "Oltre Il Mare",
+      "kind": "bar",
+      "lat": 28.010704,
+      "lon": -16.640831,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/986612031",
+      "name": "OMM",
+      "kind": "bar",
+      "lat": 28.057895,
+      "lon": -16.729167,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886090354",
+      "name": "Onesimo",
+      "kind": "bar",
+      "lat": 28.416259,
+      "lon": -16.545944,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2498397922",
+      "name": "Orche",
+      "kind": "bar",
+      "lat": 28.468837,
+      "lon": -16.255565,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6327623784",
+      "name": "Orquidea",
+      "kind": "bar",
+      "lat": 28.085528,
+      "lon": -16.73025,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Su 10:00-18:00"
+    },
+    {
+      "id": "node/2169692840",
+      "name": "Our Place",
+      "kind": "pub",
+      "lat": 28.009622,
+      "lon": -16.64415,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1784820249",
+      "name": "Pacaco",
+      "kind": "bar",
+      "lat": 28.049574,
+      "lon": -16.623172,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7072604940",
+      "name": "Paddy McGinty's Irish Bar",
+      "kind": "bar",
+      "lat": 28.12792,
+      "lon": -16.782935,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/1097743424",
+      "name": "Paddy Otaffys Sports Bar",
+      "kind": "bar",
+      "lat": 28.078368,
+      "lon": -16.727279,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6330671499",
+      "name": "Palmera",
+      "kind": "bar",
+      "lat": 28.085883,
+      "lon": -16.73039,
+      "outdoorSeating": true,
+      "openingHours": "Mo-Su 10:00-18:00"
+    },
+    {
+      "id": "node/903038336",
+      "name": "Palmero",
+      "kind": "bar",
+      "lat": 28.271173,
+      "lon": -16.818484,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7139238689",
+      "name": "Palms Sports Bar",
+      "kind": "bar",
+      "lat": 28.081565,
+      "lon": -16.725323,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12425898913",
+      "name": "Panaria",
+      "kind": "bar",
+      "lat": 28.052596,
+      "lon": -16.715266,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3097155421",
+      "name": "Paninoteca",
+      "kind": "bar",
+      "lat": 28.471088,
+      "lon": -16.24954,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6738900278",
+      "name": "Papa Pepe",
+      "kind": "bar",
+      "lat": 28.392735,
+      "lon": -16.629039,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037458",
+      "name": "Parada",
+      "kind": "bar",
+      "lat": 28.211851,
+      "lon": -16.781257,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037713",
+      "name": "Parada",
+      "kind": "bar",
+      "lat": 28.297336,
+      "lon": -16.816215,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3827721994",
+      "name": "Parada",
+      "kind": "bar",
+      "lat": 28.39075,
+      "lon": -16.522858,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037862",
+      "name": "Paranda",
+      "kind": "pub",
+      "lat": 28.392993,
+      "lon": -16.589969,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037838",
+      "name": "Parilla Tacoronte",
+      "kind": "bar",
+      "lat": 28.486486,
+      "lon": -16.410586,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2503316775",
+      "name": "París",
+      "kind": "bar",
+      "lat": 28.446586,
+      "lon": -16.298774,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6354816828",
+      "name": "Paseo 24",
+      "kind": "bar",
+      "lat": 28.043444,
+      "lon": -16.540165,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886088596",
+      "name": "Penny",
+      "kind": "pub",
+      "lat": 28.416773,
+      "lon": -16.546387,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886103250",
+      "name": "Pepito",
+      "kind": "bar",
+      "lat": 28.414787,
+      "lon": -16.538973,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2079194487",
+      "name": "Perdomo",
+      "kind": "bar",
+      "lat": 28.417647,
+      "lon": -16.550981,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4088748815",
+      "name": "Pirata brasileiro",
+      "kind": "bar",
+      "lat": 28.484303,
+      "lon": -16.314915,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1234593018",
+      "name": "Piss-Pass",
+      "kind": "bar",
+      "lat": 28.492432,
+      "lon": -16.368255,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5592464435",
+      "name": "Pitanga",
+      "kind": "pub",
+      "lat": 28.469704,
+      "lon": -16.247714,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2632461241",
+      "name": "Pizzería La Esquina",
+      "kind": "bar",
+      "lat": 28.37225,
+      "lon": -16.850144,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1238158679",
+      "name": "PJ's",
+      "kind": "bar",
+      "lat": 28.061827,
+      "lon": -16.731437,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7149293477",
+      "name": "Place 2B",
+      "kind": "bar",
+      "lat": 28.081762,
+      "lon": -16.732665,
+      "outdoorSeating": true,
+      "website": "https://www.diamondresortsandhotels.com/Resorts/Sunset-Bay-Club/Dining?MKC=GOOGLE"
+    },
+    {
+      "id": "node/6339939225",
+      "name": "Players Lounge",
+      "kind": "pub",
+      "lat": 28.051733,
+      "lon": -16.722107,
+      "outdoorSeating": true,
+      "street": "Paseo las Vistas"
+    },
+    {
+      "id": "node/1245587022",
+      "name": "Plaza",
+      "kind": "bar",
+      "lat": 28.296947,
+      "lon": -16.816003,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1386021029",
+      "name": "Plaza",
+      "kind": "bar",
+      "lat": 28.451809,
+      "lon": -16.366959,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9496620317",
+      "name": "Plaza",
+      "kind": "bar",
+      "lat": 28.201038,
+      "lon": -16.827503,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10899666909",
+      "name": "Plaza",
+      "kind": "bar",
+      "lat": 28.02909,
+      "lon": -16.597839,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/462197533",
+      "name": "pool bar",
+      "kind": "bar",
+      "lat": 28.083675,
+      "lon": -16.727548,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7054796439",
+      "name": "Pool center",
+      "kind": "bar",
+      "lat": 28.078608,
+      "lon": -16.735781,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1697905907",
+      "name": "Portugues",
+      "kind": "bar",
+      "lat": 28.400754,
+      "lon": -16.361145,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13153115064",
+      "name": "Princess Di",
+      "kind": "bar",
+      "lat": 28.060512,
+      "lon": -16.733426,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Fr 19:00+; Sa,Su 12:00+"
+    },
+    {
+      "id": "node/2622758384",
+      "name": "Pub Haring",
+      "kind": "bar",
+      "lat": 28.483813,
+      "lon": -16.314972,
+      "outdoorSeating": false,
+      "street": "Calle Doctor Zamenhoff",
+      "place": "San Cristobal de La Laguna"
+    },
+    {
+      "id": "node/903036922",
+      "name": "Punta Brava",
+      "kind": "bar",
+      "lat": 28.409265,
+      "lon": -16.566799,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6926665515",
+      "name": "Punto Blanco",
+      "kind": "bar",
+      "lat": 28.372673,
+      "lon": -16.710187,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8147208888",
+      "name": "Punto de encuentro",
+      "kind": "pub",
+      "lat": 28.367086,
+      "lon": -16.718708,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Sa 07:15-21:00"
+    },
+    {
+      "id": "node/3724356567",
+      "name": "Punto de Encuentro",
+      "kind": "bar",
+      "lat": 28.20809,
+      "lon": -16.778035,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2079194489",
+      "name": "Punto y Aparte",
+      "kind": "bar",
+      "lat": 28.416915,
+      "lon": -16.554022,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11505358385",
+      "name": "Queimada",
+      "kind": "bar",
+      "lat": 28.045505,
+      "lon": -16.53686,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2497180480",
+      "name": "Quevedo",
+      "kind": "bar",
+      "lat": 28.461641,
+      "lon": -16.256994,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9004375827",
+      "name": "Quintuma",
+      "kind": "pub",
+      "lat": 28.465205,
+      "lon": -16.28285,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886103242",
+      "name": "Reilupeli",
+      "kind": "bar",
+      "lat": 28.413401,
+      "lon": -16.555467,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3799185859",
+      "name": "Restaurante Ferdi's",
+      "kind": "bar",
+      "lat": 28.463939,
+      "lon": -16.453572,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2503316780",
+      "name": "Retamar",
+      "kind": "bar",
+      "lat": 28.446623,
+      "lon": -16.298155,
+      "outdoorSeating": false,
+      "street": "Carretera del Rosario"
+    },
+    {
+      "id": "node/5273601663",
+      "name": "Reveron",
+      "kind": "bar",
+      "lat": 28.379753,
+      "lon": -16.645435,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/903038212",
+      "name": "Rincon de Anaga",
+      "kind": "pub",
+      "lat": 28.513383,
+      "lon": -16.305972,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/930192138",
+      "name": "Rincón del Norte",
+      "kind": "bar",
+      "lat": 28.369657,
+      "lon": -16.848854,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7134024185",
+      "name": "Rock n Hope",
+      "kind": "bar",
+      "lat": 28.032905,
+      "lon": -16.562726,
+      "outdoorSeating": false,
+      "street": "Calle Hernán Cortés",
+      "openingHours": "Tu-Su 12:30-23:45"
+    },
+    {
+      "id": "node/1784581407",
+      "name": "Roma Roca",
+      "kind": "bar",
+      "lat": 28.355685,
+      "lon": -16.78226,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1517548963",
+      "name": "Room no 11",
+      "kind": "bar",
+      "lat": 28.087325,
+      "lon": -16.737617,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11110309206",
+      "name": "Rosas",
+      "kind": "bar",
+      "lat": 28.014401,
+      "lon": -16.653267,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13043391763",
+      "name": "Rosy's",
+      "kind": "pub",
+      "lat": 28.058687,
+      "lon": -16.729468,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/947003153",
+      "name": "Route 66",
+      "kind": "bar",
+      "lat": 28.239318,
+      "lon": -16.844117,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11575119751",
+      "name": "Roxanne",
+      "kind": "pub",
+      "lat": 28.050755,
+      "lon": -16.716486,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3097155427",
+      "name": "Royal",
+      "kind": "bar",
+      "lat": 28.469529,
+      "lon": -16.250309,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10899667034",
+      "name": "Royal Level Lounge",
+      "kind": "bar",
+      "lat": 28.028623,
+      "lon": -16.598814,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2558019415",
+      "name": "Royma",
+      "kind": "bar",
+      "lat": 28.461389,
+      "lon": -16.266832,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5960069551",
+      "name": "Sabor de Italia",
+      "kind": "bar",
+      "lat": 28.440461,
+      "lon": -16.306992,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9864753264",
+      "name": "Sabores",
+      "kind": "bar",
+      "lat": 28.373514,
+      "lon": -16.763974,
+      "outdoorSeating": false,
+      "street": "Calle Eutropio Rodríguez de la Sierra",
+      "place": "Garachico",
+      "openingHours": "Tu-Th,Su 09:00-22:30; Fr-Sa 09:00-24:00; Mo off"
+    },
+    {
+      "id": "node/6638444579",
+      "name": "Safari",
+      "kind": "bar",
+      "lat": 28.07894,
+      "lon": -16.727961,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4652744264",
+      "name": "Sala Andrómeda 2",
+      "kind": "bar",
+      "lat": 28.101146,
+      "lon": -16.48392,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/1330690780",
+      "name": "Salitre",
+      "kind": "bar",
+      "lat": 28.555906,
+      "lon": -16.341637,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8202573124",
+      "name": "Salon El Cubano",
+      "kind": "bar",
+      "lat": 28.410444,
+      "lon": -16.491376,
+      "outdoorSeating": false,
+      "openingHours": "Fr-Su 13:00-18:00"
+    },
+    {
+      "id": "node/8149612980",
+      "name": "Salvaje",
+      "kind": "bar",
+      "lat": 28.033067,
+      "lon": -16.563009,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886089201",
+      "name": "Same 1",
+      "kind": "bar",
+      "lat": 28.413765,
+      "lon": -16.556642,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886089923",
+      "name": "Same II",
+      "kind": "bar",
+      "lat": 28.411985,
+      "lon": -16.556919,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3639755698",
+      "name": "Samoga",
+      "kind": "bar",
+      "lat": 28.479955,
+      "lon": -16.435242,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038017",
+      "name": "San Bernardo",
+      "kind": "bar",
+      "lat": 28.366713,
+      "lon": -16.830529,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5273601657",
+      "name": "San Jose",
+      "kind": "bar",
+      "lat": 28.379548,
+      "lon": -16.644838,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037104",
+      "name": "San José",
+      "kind": "bar",
+      "lat": 28.456096,
+      "lon": -16.361486,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5418813823",
+      "name": "San Pedro",
+      "kind": "bar",
+      "lat": 28.315584,
+      "lon": -16.411581,
+      "outdoorSeating": false,
+      "openingHours": "We-Fr 08:00-13:30, 16:00-22:00; Sa, Su 09:00-13:30, 17:00-22:00"
+    },
+    {
+      "id": "node/2362122324",
+      "name": "San Pedro Bambubar",
+      "kind": "bar",
+      "lat": 28.395536,
+      "lon": -16.593938,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2562885201",
+      "name": "San Telmo",
+      "kind": "bar",
+      "lat": 28.446377,
+      "lon": -16.29859,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4269936407",
+      "name": "Santa Cruz",
+      "kind": "bar",
+      "lat": 28.459633,
+      "lon": -16.25894,
+      "outdoorSeating": false,
+      "street": "Calle Góngora",
+      "openingHours": "Mo-Su 06:00-22:00"
+    },
+    {
+      "id": "node/5792886066",
+      "name": "Sax",
+      "kind": "bar",
+      "lat": 28.060964,
+      "lon": -16.733732,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2529891531",
+      "name": "Scandi bar",
+      "kind": "pub",
+      "lat": 28.051217,
+      "lon": -16.72129,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1072510156",
+      "name": "Scoobys",
+      "kind": "pub",
+      "lat": 28.238994,
+      "lon": -16.841179,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886089411",
+      "name": "Seguro del Sol",
+      "kind": "bar",
+      "lat": 28.412598,
+      "lon": -16.55564,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/9872104588",
+      "name": "Sioux",
+      "kind": "bar",
+      "lat": 28.372467,
+      "lon": -16.765926,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7054931112",
+      "name": "Skybar",
+      "kind": "bar",
+      "lat": 28.079419,
+      "lon": -16.734821,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903037419",
+      "name": "Soto",
+      "kind": "bar",
+      "lat": 28.297065,
+      "lon": -16.816072,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7139620760",
+      "name": "Soul city",
+      "kind": "bar",
+      "lat": 28.081001,
+      "lon": -16.730286,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2572705946",
+      "name": "Sputnik",
+      "kind": "bar",
+      "lat": 28.467092,
+      "lon": -16.256981,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038384",
+      "name": "Sr. José",
+      "kind": "bar",
+      "lat": 28.515594,
+      "lon": -16.362132,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/313503701",
+      "name": "St. Eugen's",
+      "kind": "bar",
+      "lat": 28.07832,
+      "lon": -16.732391,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/886087764",
+      "name": "Stallones",
+      "kind": "bar",
+      "lat": 28.41187,
+      "lon": -16.556793,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7149222353",
+      "name": "Sun Inn",
+      "kind": "bar",
+      "lat": 28.082878,
+      "lon": -16.732202,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1505366448",
+      "name": "Sundowners Bar",
+      "kind": "bar",
+      "lat": 28.029385,
+      "lon": -16.611323,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/313503847",
+      "name": "Sunset View",
+      "kind": "bar",
+      "lat": 28.079536,
+      "lon": -16.734903,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5202188825",
+      "name": "Sushi Amore",
+      "kind": "bar",
+      "lat": 28.056703,
+      "lon": -16.726971,
+      "outdoorSeating": false,
+      "street": "Avenida Antonio Domínguez",
+      "website": "https://www.sushiamore.com/",
+      "openingHours": "Mo-Sa 13:30-17:00, 19:30-23:30"
+    },
+    {
+      "id": "node/903039012",
+      "name": "Suso",
+      "kind": "bar",
+      "lat": 28.480246,
+      "lon": -16.412212,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/859882601",
+      "name": "Swing Pool Chiringuito",
+      "kind": "bar",
+      "lat": 28.022563,
+      "lon": -16.620095,
+      "outdoorSeating": true,
+      "street": "Calle Vial",
+      "place": "San Miguel de Abona",
+      "openingHours": "10:00-21:00"
+    },
+    {
+      "id": "node/1784740881",
+      "name": "Tabaiba",
+      "kind": "bar",
+      "lat": 28.394916,
+      "lon": -16.648449,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2601190791",
+      "name": "Taberna Casa Tito",
+      "kind": "bar",
+      "lat": 28.470994,
+      "lon": -16.272696,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/710318140",
+      "name": "Taberna Cueva del Viento",
+      "kind": "pub",
+      "lat": 28.352054,
+      "lon": -16.704351,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/903037216",
+      "name": "Tacoronte",
+      "kind": "bar",
+      "lat": 28.475779,
+      "lon": -16.416829,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2503316783",
+      "name": "Tamanaco",
+      "kind": "bar",
+      "lat": 28.446748,
+      "lon": -16.292499,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038196",
+      "name": "Tamarco",
+      "kind": "bar",
+      "lat": 28.522127,
+      "lon": -16.349712,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/886089350",
+      "name": "Tambora",
+      "kind": "bar",
+      "lat": 28.416705,
+      "lon": -16.546542,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7242377903",
+      "name": "Tanyo's Bar",
+      "kind": "bar",
+      "lat": 28.082014,
+      "lon": -16.73493,
+      "outdoorSeating": false,
+      "street": "Calle Valencia"
+    },
+    {
+      "id": "node/5952486079",
+      "name": "Tapas y Calderos",
+      "kind": "bar",
+      "lat": 28.446202,
+      "lon": -16.304877,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13907637683",
+      "name": "Tasca \"La Moncloa\"",
+      "kind": "bar",
+      "lat": 28.344726,
+      "lon": -16.846053,
+      "outdoorSeating": true,
+      "openingHours": "Tu 17:30+; We-Su 11:30-14:30,17:30+; Mo off"
+    },
+    {
+      "id": "node/1446156654",
+      "name": "Tasca de Pincho en Pincho",
+      "kind": "bar",
+      "lat": 28.458626,
+      "lon": -16.257623,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2587900474",
+      "name": "Tasca El Despacho",
+      "kind": "bar",
+      "lat": 28.490004,
+      "lon": -16.321295,
+      "outdoorSeating": false,
+      "street": "Calle San Antonio",
+      "place": "San Cristóbal de La Laguna"
+    },
+    {
+      "id": "node/6354834258",
+      "name": "Tasca El Lagar",
+      "kind": "bar",
+      "lat": 28.044537,
+      "lon": -16.538936,
+      "outdoorSeating": false,
+      "openingHours": "Mo, Tu, Th-Su 09:00-23:00"
+    },
+    {
+      "id": "node/1439806910",
+      "name": "Tasca Era las Enriquetas",
+      "kind": "bar",
+      "lat": 28.418715,
+      "lon": -16.34186,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3827721993",
+      "name": "Tasca Guachinche",
+      "kind": "bar",
+      "lat": 28.371725,
+      "lon": -16.50653,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792886068",
+      "name": "Tasca La Cabana",
+      "kind": "bar",
+      "lat": 28.380326,
+      "lon": -16.687,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6152312624",
+      "name": "Tasca La Llovizna",
+      "kind": "bar",
+      "lat": 28.474538,
+      "lon": -16.30016,
+      "outdoorSeating": false,
+      "street": "Pasaje el Dátil",
+      "place": "Finca España - Gracia, San Cristóbal de La Laguna"
+    },
+    {
+      "id": "node/2500564018",
+      "name": "Tasca Las Raíces",
+      "kind": "bar",
+      "lat": 28.460832,
+      "lon": -16.256,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4362236089",
+      "name": "Tasca Los Molinos",
+      "kind": "bar",
+      "lat": 28.487145,
+      "lon": -16.320205,
+      "outdoorSeating": false,
+      "street": "Calle San Honorato"
+    },
+    {
+      "id": "node/5275771082",
+      "name": "Tasca mi pueblo",
+      "kind": "pub",
+      "lat": 28.383633,
+      "lon": -16.612121,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4434338689",
+      "name": "Tasca Restaurante Emilio y Mar",
+      "kind": "bar",
+      "lat": 28.411404,
+      "lon": -16.498484,
+      "outdoorSeating": false,
+      "street": "Carretera Nueva Corujera",
+      "openingHours": "We-Su 12:30-22:00"
+    },
+    {
+      "id": "node/4886591439",
+      "name": "Tasca Verode",
+      "kind": "bar",
+      "lat": 28.524248,
+      "lon": -16.348237,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5304610000",
+      "name": "Tasca-Bar El Correo",
+      "kind": "bar",
+      "lat": 28.340282,
+      "lon": -16.419076,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6976210315",
+      "name": "Tasca-Café El Rinconcito",
+      "kind": "bar",
+      "lat": 28.462078,
+      "lon": -16.252722,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5280311309",
+      "name": "Tasquita el Vivo",
+      "kind": "pub",
+      "lat": 28.37702,
+      "lon": -16.585209,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/12334249819",
+      "name": "Taste of Bavaria",
+      "kind": "bar",
+      "lat": 28.415149,
+      "lon": -16.553316,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1519344528",
+      "name": "Tasty Corner",
+      "kind": "bar",
+      "lat": 28.085252,
+      "lon": -16.736298,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5989744147",
+      "name": "Taton",
+      "kind": "bar",
+      "lat": 28.43813,
+      "lon": -16.310689,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1350827911",
+      "name": "Tea & Chocolat",
+      "kind": "bar",
+      "lat": 28.475312,
+      "lon": -16.418554,
+      "outdoorSeating": true,
+      "website": "https://www.teychocolate.com/",
+      "openingHours": "Mo-Th 16:45-23:30; Fr 16:45-00:30; Sa 14:45-00:30; Su 14:45-23:30"
+    },
+    {
+      "id": "node/10291210518",
+      "name": "Teidrago",
+      "kind": "bar",
+      "lat": 28.369309,
+      "lon": -16.720399,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5652235926",
+      "name": "TeneChicha",
+      "kind": "pub",
+      "lat": 28.427105,
+      "lon": -16.298735,
+      "outdoorSeating": false,
+      "openingHours": "Su-Th 13:00-02:00"
+    },
+    {
+      "id": "node/6751276485",
+      "name": "Tenedores & Sabores",
+      "kind": "bar",
+      "lat": 28.181171,
+      "lon": -16.815328,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903038487",
+      "name": "Tenerife",
+      "kind": "bar",
+      "lat": 28.269916,
+      "lon": -16.819357,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2153861372",
+      "name": "Tenerife Sun Bar",
+      "kind": "pub",
+      "lat": 28.009757,
+      "lon": -16.64413,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/11635439028",
+      "name": "Tenerife Tennis Bar",
+      "kind": "bar",
+      "lat": 28.073434,
+      "lon": -16.692058,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6976210285",
+      "name": "Teovega",
+      "kind": "bar",
+      "lat": 28.462641,
+      "lon": -16.251513,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/886103121",
+      "name": "Terraza Alta",
+      "kind": "bar",
+      "lat": 28.416398,
+      "lon": -16.543107,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5995518917",
+      "name": "Terraza Kuatro",
+      "kind": "bar",
+      "lat": 28.437779,
+      "lon": -16.305863,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/11758652931",
+      "name": "Terraza Marale",
+      "kind": "bar",
+      "lat": 28.239894,
+      "lon": -16.841065,
+      "outdoorSeating": true,
+      "street": "Avenida Quinto Centenario",
+      "place": "Puerto Santiago",
+      "openingHours": "Tu-We off"
+    },
+    {
+      "id": "node/4594860291",
+      "name": "terraza sunset 290",
+      "kind": "bar",
+      "lat": 28.414337,
+      "lon": -16.508976,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Th 17:00-02:00; Fr-Sa 12:00-02:00; Su 12:00-21:00"
+    },
+    {
+      "id": "way/141118872",
+      "name": "Terraza Taoro",
+      "kind": "bar",
+      "lat": 28.41291,
+      "lon": -16.548594,
+      "outdoorSeating": true
+    },
+    {
+      "id": "way/605533773",
+      "name": "Terraza Tasiri",
+      "kind": "pub",
+      "lat": 28.377038,
+      "lon": -16.361122,
+      "outdoorSeating": true,
+      "openingHours": "Tu-Sa 17:00-02:00; Su 14:00-22:00"
+    },
+    {
+      "id": "node/8772293221",
+      "name": "terrazas sauzal",
+      "kind": "bar",
+      "lat": 28.479579,
+      "lon": -16.435481,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/312544494",
+      "name": "The Anchor",
+      "kind": "pub",
+      "lat": 28.06216,
+      "lon": -16.729255,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13310972232",
+      "name": "The Big Ben",
+      "kind": "pub",
+      "lat": 28.047964,
+      "lon": -16.710268,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1526383122",
+      "name": "The Cheshire Cat",
+      "kind": "bar",
+      "lat": 28.082469,
+      "lon": -16.735298,
+      "outdoorSeating": false,
+      "openingHours": "21:00-02:00"
+    },
+    {
+      "id": "node/12705668680",
+      "name": "The Corner",
+      "kind": "bar",
+      "lat": 28.07842,
+      "lon": -16.735299,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1072487527",
+      "name": "The Courtyard",
+      "kind": "pub",
+      "lat": 28.239039,
+      "lon": -16.844297,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6858278866",
+      "name": "The Craft Room",
+      "kind": "pub",
+      "lat": 28.465017,
+      "lon": -16.250786,
+      "outdoorSeating": false,
+      "street": "Calle Antonio Domínguez Alfonso"
+    },
+    {
+      "id": "node/11500871537",
+      "name": "The Dubliner",
+      "kind": "pub",
+      "lat": 28.466948,
+      "lon": -16.252251,
+      "outdoorSeating": false,
+      "street": "Calle de Imeldo Serís",
+      "place": "Santa Cruz de Tenerife"
+    },
+    {
+      "id": "node/12547836101",
+      "name": "The Dubliner",
+      "kind": "pub",
+      "lat": 28.060655,
+      "lon": -16.732649,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1516747918",
+      "name": "The First and Last",
+      "kind": "pub",
+      "lat": 28.084764,
+      "lon": -16.736107,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1635645782",
+      "name": "The fountain bar",
+      "kind": "pub",
+      "lat": 28.051061,
+      "lon": -16.719221,
+      "outdoorSeating": false,
+      "street": "Paseo Berlín"
+    },
+    {
+      "id": "node/957165082",
+      "name": "the gaelic corner",
+      "kind": "pub",
+      "lat": 28.060626,
+      "lon": -16.732565,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3027711190",
+      "name": "The Gramophone Bar",
+      "kind": "bar",
+      "lat": 28.4178,
+      "lon": -16.543171,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/313682158",
+      "name": "The Horseshoe",
+      "kind": "pub",
+      "lat": 28.122071,
+      "lon": -16.773888,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6336371991",
+      "name": "The Irish Oak",
+      "kind": "pub",
+      "lat": 28.084555,
+      "lon": -16.731759,
+      "outdoorSeating": true,
+      "street": "Calle Castilla"
+    },
+    {
+      "id": "node/7063600079",
+      "name": "The Mad Hatter",
+      "kind": "bar",
+      "lat": 28.127852,
+      "lon": -16.782896,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1072481585",
+      "name": "The Outside Inn",
+      "kind": "pub",
+      "lat": 28.238761,
+      "lon": -16.844576,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/6329777685",
+      "name": "The Patio",
+      "kind": "bar",
+      "lat": 28.05214,
+      "lon": -16.703762,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1097743369",
+      "name": "The Pirate",
+      "kind": "bar",
+      "lat": 28.081752,
+      "lon": -16.726575,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7153518999",
+      "name": "The Pub",
+      "kind": "bar",
+      "lat": 28.085722,
+      "lon": -16.731437,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5792885640",
+      "name": "The Royal Clipper",
+      "kind": "bar",
+      "lat": 28.06102,
+      "lon": -16.733816,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7055036728",
+      "name": "The Rumpot Tenerife",
+      "kind": "bar",
+      "lat": 28.080003,
+      "lon": -16.731051,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/6961389536",
+      "name": "The Sixteenth",
+      "kind": "bar",
+      "lat": 28.120898,
+      "lon": -16.775632,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7063209951",
+      "name": "The Star Bar",
+      "kind": "bar",
+      "lat": 28.074945,
+      "lon": -16.731133,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2529891532",
+      "name": "The Target",
+      "kind": "pub",
+      "lat": 28.051166,
+      "lon": -16.721223,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7149196853",
+      "name": "The Terrace Bar",
+      "kind": "bar",
+      "lat": 28.083344,
+      "lon": -16.732146,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7054973629",
+      "name": "The Thirsty Turtle",
+      "kind": "bar",
+      "lat": 28.078711,
+      "lon": -16.732731,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1097743400",
+      "name": "The Tony Jug",
+      "kind": "bar",
+      "lat": 28.081722,
+      "lon": -16.726478,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/312547827",
+      "name": "The Travellers' Rest",
+      "kind": "pub",
+      "lat": 28.063289,
+      "lon": -16.730577,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/10814265626",
+      "name": "The Tunnel Bar",
+      "kind": "bar",
+      "lat": 28.050475,
+      "lon": -16.720521,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7242378280",
+      "name": "The Turf Yard",
+      "kind": "bar",
+      "lat": 28.082162,
+      "lon": -16.734945,
+      "outdoorSeating": false,
+      "street": "Calle Valencia"
+    },
+    {
+      "id": "node/7149195104",
+      "name": "The Wigan Arms",
+      "kind": "pub",
+      "lat": 28.083102,
+      "lon": -16.732432,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/1505366833",
+      "name": "the Wildgeese",
+      "kind": "pub",
+      "lat": 28.024795,
+      "lon": -16.60907,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1519328528",
+      "name": "The Winchester",
+      "kind": "bar",
+      "lat": 28.087777,
+      "lon": -16.738061,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/4355676229",
+      "name": "The Wine",
+      "kind": "bar",
+      "lat": 28.242984,
+      "lon": -16.839847,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2549041542",
+      "name": "Tiggy's Bar",
+      "kind": "bar",
+      "lat": 28.095986,
+      "lon": -16.744597,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039734",
+      "name": "Tindaya",
+      "kind": "pub",
+      "lat": 28.266923,
+      "lon": -16.820661,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/903039322",
+      "name": "Tinguaro",
+      "kind": "bar",
+      "lat": 28.390391,
+      "lon": -16.66233,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1180835865",
+      "name": "Tío Mario",
+      "kind": "bar",
+      "lat": 28.417486,
+      "lon": -16.503331,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1322646948",
+      "name": "Tito’s Beach",
+      "kind": "bar",
+      "lat": 28.40595,
+      "lon": -16.532929,
+      "outdoorSeating": false,
+      "openingHours": "Su-Th 15:00-00:30; Fr-Sa 15:00-0200"
+    },
+    {
+      "id": "node/4040062588",
+      "name": "Tocuyo",
+      "kind": "bar",
+      "lat": 28.490325,
+      "lon": -16.316293,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Sa 12:00-15:00,17:00-02:00"
+    },
+    {
+      "id": "node/1520988515",
+      "name": "Torviscas Beach Club",
+      "kind": "bar",
+      "lat": 28.083822,
+      "lon": -16.736051,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/6117378442",
+      "name": "Tramps, The King of Clubs",
+      "kind": "bar",
+      "lat": 28.065198,
+      "lon": -16.730574,
+      "outdoorSeating": true,
+      "street": "Avenida del Arquitecto Gómez Cuesta",
+      "place": "Arona",
+      "website": "https://www.trampstenerife.com/",
+      "openingHours": "22:00-06:00"
+    },
+    {
+      "id": "node/903036815",
+      "name": "Triana",
+      "kind": "bar",
+      "lat": 28.369679,
+      "lon": -16.853129,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1237603586",
+      "name": "Triana",
+      "kind": "bar",
+      "lat": 28.380072,
+      "lon": -16.692266,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2504462021",
+      "name": "Tropical",
+      "kind": "bar",
+      "lat": 28.448087,
+      "lon": -16.288149,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1778176464",
+      "name": "Tropicana",
+      "kind": "bar",
+      "lat": 28.18279,
+      "lon": -16.815122,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1521002158",
+      "name": "Trópico Beach Bar",
+      "kind": "bar",
+      "lat": 28.082109,
+      "lon": -16.735761,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/1204761169",
+      "name": "Unique",
+      "kind": "bar",
+      "lat": 28.083006,
+      "lon": -16.733758,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/3699854827",
+      "name": "Urban Coffee Lounge",
+      "kind": "bar",
+      "lat": 28.473633,
+      "lon": -16.250554,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2495273256",
+      "name": "Urbano",
+      "kind": "bar",
+      "lat": 28.461214,
+      "lon": -16.41537,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/5275770759",
+      "name": "Urbano",
+      "kind": "bar",
+      "lat": 28.38636,
+      "lon": -16.584993,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1548800577",
+      "name": "Valentín",
+      "kind": "bar",
+      "lat": 28.55291,
+      "lon": -16.277635,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3021771452",
+      "name": "Varadero",
+      "kind": "bar",
+      "lat": 28.225157,
+      "lon": -16.837662,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2113544608",
+      "name": "Ven y Pica",
+      "kind": "pub",
+      "lat": 28.470769,
+      "lon": -16.343036,
+      "outdoorSeating": false
+    },
+    {
+      "id": "way/360558905",
+      "name": "Ventorrillo del Jaral",
+      "kind": "bar",
+      "lat": 28.203212,
+      "lon": -16.755191,
+      "outdoorSeating": false,
+      "openingHours": "Fr-Su"
+    },
+    {
+      "id": "node/903040138",
+      "name": "Vera Cruz",
+      "kind": "bar",
+      "lat": 28.097648,
+      "lon": -16.617614,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2113544851",
+      "name": "Veracruz",
+      "kind": "bar",
+      "lat": 28.396614,
+      "lon": -16.560879,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1505366472",
+      "name": "Verde",
+      "kind": "bar",
+      "lat": 28.028869,
+      "lon": -16.601088,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/943476558",
+      "name": "Verode",
+      "kind": "bar",
+      "lat": 28.356553,
+      "lon": -16.779648,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2607089762",
+      "name": "Verónica",
+      "kind": "bar",
+      "lat": 28.467218,
+      "lon": -16.260552,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2469229174",
+      "name": "Viña Lagar",
+      "kind": "bar",
+      "lat": 28.459894,
+      "lon": -16.257058,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1215898356",
+      "name": "Virginia",
+      "kind": "bar",
+      "lat": 28.098725,
+      "lon": -16.619135,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1380943284",
+      "name": "ViVO",
+      "kind": "bar",
+      "lat": 28.064715,
+      "lon": -16.730169,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1505366476",
+      "name": "Volare Cabaret Showbar",
+      "kind": "bar",
+      "lat": 28.023985,
+      "lon": -16.609584,
+      "outdoorSeating": false,
+      "openingHours": "Mo-Fr 18:00-02:00; Sa-Su 15:00-02:00"
+    },
+    {
+      "id": "node/5596538040",
+      "name": "Volcano",
+      "kind": "bar",
+      "lat": 28.471191,
+      "lon": -16.247451,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/8750925517",
+      "name": "Wacon",
+      "kind": "pub",
+      "lat": 28.434504,
+      "lon": -16.319772,
+      "outdoorSeating": false,
+      "street": "Avenida Los Majuelos",
+      "openingHours": "Tu-Fr 06:00-23:00; Sa,Su 08:00-23:00"
+    },
+    {
+      "id": "node/313482534",
+      "name": "Waikiki Beach Cocktail Bar",
+      "kind": "bar",
+      "lat": 28.073565,
+      "lon": -16.733101,
+      "outdoorSeating": true
+    },
+    {
+      "id": "node/2589501923",
+      "name": "Waikiki Beach Fun Pub",
+      "kind": "bar",
+      "lat": 28.064944,
+      "lon": -16.731575,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/679481044",
+      "name": "Walhalla",
+      "kind": "bar",
+      "lat": 28.415136,
+      "lon": -16.553466,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7063254311",
+      "name": "Walli High Bar",
+      "kind": "bar",
+      "lat": 28.074773,
+      "lon": -16.731019,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/1097743371",
+      "name": "Warsteiner Eck",
+      "kind": "pub",
+      "lat": 28.12032,
+      "lon": -16.775676,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12157069901",
+      "name": "Wine&Cheese Bar",
+      "kind": "bar",
+      "lat": 28.468729,
+      "lon": -16.248728,
+      "outdoorSeating": false,
+      "street": "Calle San Francisco"
+    },
+    {
+      "id": "node/1237181522",
+      "name": "Wuimppy",
+      "kind": "bar",
+      "lat": 28.213521,
+      "lon": -16.78316,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3178490855",
+      "name": "Yaiza",
+      "kind": "bar",
+      "lat": 28.295783,
+      "lon": -16.373468,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13748596675",
+      "name": "Yerbabuena house bar",
+      "kind": "bar",
+      "lat": 28.492092,
+      "lon": -16.315892,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2589501917",
+      "name": "Yordy's Sports Bar",
+      "kind": "bar",
+      "lat": 28.065328,
+      "lon": -16.731893,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/313777346",
+      "name": "Yorkshire Owl",
+      "kind": "pub",
+      "lat": 28.072421,
+      "lon": -16.729985,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/13384321801",
+      "name": "Ysla Job's Bar",
+      "kind": "bar",
+      "lat": 28.369532,
+      "lon": -16.848008,
+      "outdoorSeating": false,
+      "street": "Avenida Juan Méndez el Viejo"
+    },
+    {
+      "id": "node/886089753",
+      "name": "Yuss",
+      "kind": "bar",
+      "lat": 28.416122,
+      "lon": -16.545961,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/12157076401",
+      "name": "Zambra SkyBar",
+      "kind": "bar",
+      "lat": 28.091969,
+      "lon": -16.739193,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/3216537063",
+      "name": "Zebenzui",
+      "kind": "bar",
+      "lat": 28.564292,
+      "lon": -16.330555,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2504464962",
+      "name": "Zipi Zape",
+      "kind": "bar",
+      "lat": 28.445787,
+      "lon": -16.300031,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/7064088758",
+      "name": "Zumería Judith",
+      "kind": "bar",
+      "lat": 28.120648,
+      "lon": -16.774789,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2469230225",
+      "name": "Zumería La Rotonda",
+      "kind": "bar",
+      "lat": 28.460278,
+      "lon": -16.256676,
+      "outdoorSeating": false
+    },
+    {
+      "id": "node/2513871738",
+      "name": "Zumería Tamarindo",
+      "kind": "bar",
+      "lat": 28.462895,
+      "lon": -16.252953,
+      "outdoorSeating": false
+    }
+  ]
+}

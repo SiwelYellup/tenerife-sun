@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+    --color-cream: #FBF3E0;
+    --color-sand: #F2E3C4;
+    --color-ink: #2C2014;
+    --color-clay: #8C6D4F;
+    --color-terracotta: #CB4F1E;
+    --color-sunfire: #E8862B;
+    --color-gold: #F2B43A;
+    --color-atlantic: #195A86;
+    --color-cloud: #8FA3B0;
+    --color-dusk: #655C84;
+
+    --font-display: "Fraunces", "Georgia", serif;
+    --font-body: "Karla", "Helvetica Neue", sans-serif;
+}
+
+/* Sun-bleached paper grain over the whole app. */
+.grain {
+    position: relative;
+}
+
+.grain::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* One orchestrated load: panel items rise in sequence. */
+@keyframes rise {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reveal .reveal-item {
+    animation: rise 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reveal .reveal-item:nth-child(1) { animation-delay: 0.05s; }
+.reveal .reveal-item:nth-child(2) { animation-delay: 0.14s; }
+.reveal .reveal-item:nth-child(3) { animation-delay: 0.23s; }
+.reveal .reveal-item:nth-child(4) { animation-delay: 0.32s; }
+.reveal .reveal-item:nth-child(5) { animation-delay: 0.41s; }
+.reveal .reveal-item:nth-child(6) { animation-delay: 0.5s; }
+.reveal .reveal-item:nth-child(7) { animation-delay: 0.59s; }
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal .reveal-item {
+        animation: none;
+    }
+}
+
+/* Range input styled as a sun track. */
+.sun-slider {
+    appearance: none;
+    height: 6px;
+    border-radius: 9999px;
+    background: linear-gradient(90deg, var(--color-sunfire), var(--color-gold) 55%, var(--color-dusk));
+    outline-offset: 4px;
+}
+
+.sun-slider::-webkit-slider-thumb {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 9999px;
+    background: radial-gradient(circle at 35% 35%, #FFD980, var(--color-sunfire) 70%);
+    border: 2px solid var(--color-terracotta);
+    box-shadow: 0 0 0 4px rgb(232 134 43 / 0.25);
+    cursor: pointer;
+}
+
+.sun-slider::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border-radius: 9999px;
+    background: radial-gradient(circle at 35% 35%, #FFD980, var(--color-sunfire) 70%);
+    border: 2px solid var(--color-terracotta);
+    box-shadow: 0 0 0 4px rgb(232 134 43 / 0.25);
+    cursor: pointer;
+}
+
+/* Leaflet chrome matched to the palette. */
+.leaflet-container {
+    font-family: var(--font-body);
+    background: var(--color-sand);
+}
+
+.leaflet-popup-content-wrapper {
+    border-radius: 10px;
+    background: var(--color-cream);
+    color: var(--color-ink);
+    box-shadow: 0 6px 24px rgb(44 32 20 / 0.25);
+}
+
+.leaflet-popup-tip {
+    background: var(--color-cream);
+}
+
+/* Soft scrollbar for the venue list. */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgb(140 109 79 / 0.35);
+    border-radius: 9999px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
